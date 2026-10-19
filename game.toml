@@ -1,0 +1,236 @@
+# Golden Sun (USA, Europe) — gbarecomp config.
+# Schema: gbarecomp/docs/TOML_SCHEMA.md
+#
+# Seeds ([[extra_func]], [[code_copy]], [[jump_table]], [[data_range]]) are
+# added by hand after reviewing the runtime's miss proposals
+# (recomp_master_misses_AGSE.toml.frag). Never merge them automatically.
+#
+# The recompiler reads the "extended image": the cartridge followed by its 96
+# map-code overlays, unpacked (tools/overlays, scripts/regen.sh). [program]
+# and [identity] describe that image; the runtime ignores both and checks the
+# real cartridge against [rom]. overlays.toml is generated and maps the RAM code.
+
+[game]
+name = "Golden Sun"
+short_name = "golden_sun"
+
+[program]
+name = "Golden Sun (USA, Europe), map-code overlays appended"
+id = "AGSE"
+load_address = 0x08000000
+size = 0x00B00000
+entry_pc = 0x08000000
+speculative_literal_harvest = true
+aot_scan_start = 0x08000000
+aot_scan_end = 0x08800000
+static_resume_all = true
+
+[identity]
+sha1 = "3e3e47fd771aafb3aa8f3bc6b9105770fa7894db"
+md5 = "8b0fc7a6adac0683b7a6985242a91d40"
+
+[recompiler]
+entry_point = "0x08000000"
+out_dir = "generated"
+strict = true
+
+[bios]
+path = "bios/gba_bios.bin"
+sha1 = "300c20df6731a33952ded8c436f7f186d25d3492"
+hle = false
+skip_intro = true
+
+[rom]
+path = "roms/golden_sun.gba"
+sha1 = "5c4695205413df7db52b9a184815a07783999971"
+
+[save]
+type = "flash512"
+size = 65536
+path = "saves/golden_sun.sav"
+
+[runtime]
+debug_port = 19896
+window_title = "Golden Sun"
+
+[video]
+screen = "raw"
+view_width = 240
+resize_view = false
+sharp_filter = true
+widescreen = false
+
+# --- Code copied from ROM into RAM at runtime --------------------------------
+
+# InitRAMLib (decomp src/core/runtime/intr/intr.c) DMA-copies 5120 bytes of the
+# rom_770 section (src/core/ramlib.s) to IWRAM 0x03000000 and sets INTR_VECTOR
+# to it: the IRQ dispatcher and the rest of the resident RAM library.
+[[code_copy]]
+runtime_start = 0x03000000
+source_start = 0x08000770
+size = 0x1400
+name = "RamLib"
+
+[[extra_func]]
+addr = 0x03000000
+mode = "arm"
+name = "IntrMain"
+note = "IRQ entry, reached through INTR_VECTOR"
+
+# The other entries of the RAM library (decomp src/core/ramlib.s). ROM code
+# reaches them only through `ldr rN,=entry; bx rN` veneers, so discovery cannot
+# find them on its own.
+[[extra_func]]
+addr = 0x03000118
+mode = "arm"
+name = "RamLib_Func_8000888"
+
+[[extra_func]]
+addr = 0x0300012C
+mode = "arm"
+name = "RamLib_Func_800089c"
+
+[[extra_func]]
+addr = 0x0300013C
+mode = "arm"
+name = "RamLib_Func_80008ac"
+
+[[extra_func]]
+addr = 0x03000164
+mode = "arm"
+name = "RamLib_Func_80008d4"
+
+[[extra_func]]
+addr = 0x03000168
+mode = "arm"
+name = "RamLib_Func_80008d8"
+
+[[extra_func]]
+addr = 0x030001D8
+mode = "arm"
+name = "RamLib_Func_8000948"
+
+[[extra_func]]
+addr = 0x03000214
+mode = "arm"
+name = "RamLib_Func_8000984"
+
+[[extra_func]]
+addr = 0x03000250
+mode = "arm"
+name = "RamLib_Func_80009c0"
+
+[[extra_func]]
+addr = 0x030002C0
+mode = "arm"
+name = "RamLib_Func_8000a30"
+
+[[extra_func]]
+addr = 0x03000380
+mode = "arm"
+name = "RamLib_divsi3"
+
+[[extra_func]]
+addr = 0x030003AC
+mode = "arm"
+name = "RamLib_modsi3"
+
+[[extra_func]]
+addr = 0x030003E0
+mode = "arm"
+name = "RamLib_umodsi3"
+
+[[extra_func]]
+addr = 0x030003F0
+mode = "arm"
+name = "RamLib_udivsi3"
+
+[[extra_func]]
+addr = 0x030003FC
+mode = "arm"
+name = "RamLib_Func_8000b6c"
+
+[[extra_func]]
+addr = 0x030005C0
+mode = "arm"
+name = "RamLib_Func_8000d30"
+
+[[extra_func]]
+addr = 0x03000658
+mode = "thumb"
+name = "RamLib_Func_8000dc8"
+note = "sound mixer; its ARM inner loop at 0x03000828 is patched at run time"
+
+[[extra_func]]
+addr = 0x03001388
+mode = "arm"
+name = "RamLib_Func_8001af8"
+
+# Duff's-device entries (decomp ramlib.s Func_80008d8 / Func_8001af8): the
+# fill and copy loops are entered through `add pc, r12, lsr #n`, which the
+# finder cannot follow. memset: base 0x03000198, r12>>3 in 0..0x1C step 4.
+# memcpy: base 0x0300139C, (0xF0 - (r2 & 0xE0))>>2 in 4..0x3C step 8.
+
+[[extra_func]]
+addr = 0x03000198
+mode = "arm"
+
+[[extra_func]]
+addr = 0x0300019C
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030001A0
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030001A4
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030001A8
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030001AC
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030001B0
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030001B4
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030013A0
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030013A8
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030013B0
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030013B8
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030013C0
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030013C8
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030013D0
+mode = "arm"
+
+[[extra_func]]
+addr = 0x030013D8
+mode = "arm"
