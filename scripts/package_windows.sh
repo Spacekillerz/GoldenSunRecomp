@@ -36,7 +36,7 @@ mkdir -p "$TC/SDL2"
 7z x -y -bd -o"$TC" "$(fetch "$W64DEVKIT_URL" "$W64DEVKIT_SHA256")" >/dev/null
 SDL_TMP="$OUT/sdl2-extract"
 rm -rf "$SDL_TMP" && mkdir -p "$SDL_TMP"
-unzip -q "$(fetch "$SDL2_URL" "$SDL2_SHA256")" -d "$SDL_TMP"
+7z x -y -bd -o"$SDL_TMP" "$(fetch "$SDL2_URL" "$SDL2_SHA256")" >/dev/null
 mv "$SDL_TMP/$SDL2_DIR/x86_64-w64-mingw32" "$TC/SDL2/"
 cp "$SDL_TMP/$SDL2_DIR/LICENSE.txt" "$TC/SDL2/LICENSE.txt"
 rm -rf "$SDL_TMP"
