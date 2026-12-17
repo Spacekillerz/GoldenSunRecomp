@@ -4,9 +4,17 @@
 Windows: the game's machine code is statically recompiled into a native program
 with [gbarecomp], not emulated.
 
-> **Work in progress.** Nothing is released yet. The game boots and plays its
-> opening; a few code paths (the sound mixer's self-patching loop, some switch
-> statements) still run through the built-in interpreter.
+> **Alpha: experimental and unfinished.** There is no release yet, and the game
+> has not been played through.
+>
+> - It boots and plays its opening. Nothing past that has been properly tested.
+> - It can crash: an automated button-mashing run currently aborts early on.
+>   Expect to lose progress.
+> - Some code paths (mostly switch statements) still run through the built-in
+>   interpreter.
+>
+> Bug reports are welcome: say what you were doing and attach
+> `recomp_coverage_AGSE.json`, never your ROM, BIOS or a build of the game.
 
 **No game data is included or distributed.** You supply your own dump of the
 cartridge and of the GBA BIOS; the game is compiled from them on your machine.
@@ -24,6 +32,9 @@ Any other revision or region (French, German, Italian, Spanish, Japanese) is
 refused: the recompiled code is tied to this exact ROM.
 
 ### Install (Linux, Steam Deck)
+
+No release is published yet: until then, [build it yourself](#build-and-run-locally).
+The steps below apply once there is one.
 
 Download `GoldenSunRecomp-linux-x86_64-<version>.flatpak` from
 [Releases](../../releases) and install it. On a Steam Deck, do this in Desktop
@@ -170,6 +181,7 @@ them ahead of time:
 
 - `tools/overlays` (`gs_extend_rom`) unpacks every overlay exactly as it ends
   up in RAM and appends it after the cartridge: the *extended image*.
+  The three forms the sound mixer patches itself into follow the overlays.
   `game.toml`'s `[program]` and `[identity]` describe that image; the runtime
   only checks the real cartridge (`[rom]`).
 - `overlays.toml` declares each overlay, and each routine the game copies into
