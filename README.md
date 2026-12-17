@@ -88,19 +88,19 @@ shortcuts follow the printed key.
 ### Where things live
 
 Everything the app writes stays in
-`~/.var/app/io.github.roblittiere.GoldenSunRecomp/data/GoldenSunRecomp/`:
+`~/.var/app/io.github.spacekillerz.GoldenSunRecomp/data/GoldenSunRecomp/`:
 the compiled game (`src/`), your saves and save states (`saves/`), and the build
 log (`build.log`). Your ROM and BIOS are only read, never copied or modified.
 
 - **Update:** install the new release; the next launch recompiles once, usually
   in seconds.
-- **Uninstall:** `flatpak uninstall io.github.roblittiere.GoldenSunRecomp`,
+- **Uninstall:** `flatpak uninstall io.github.spacekillerz.GoldenSunRecomp`,
   then delete the folder above to remove saves too.
 
 ### Troubleshooting
 
 - **ROM or BIOS not found:** check it is the unzipped USA/Europe `.gba`, and run
-  `flatpak run io.github.roblittiere.GoldenSunRecomp --scan` to see what the
+  `flatpak run io.github.spacekillerz.GoldenSunRecomp --scan` to see what the
   search finds.
 - **Choose file does nothing:** the file dialog is not available inside the
   Flatpak sandbox yet; move the files into one of the folders above.
@@ -137,7 +137,7 @@ Camelot Software Planning; this is an unaffiliated, non-commercial project.
 Fedora: `sudo dnf install clang cmake ninja-build SDL2-devel ccache`
 
 ```sh
-git clone --recurse-submodules https://github.com/robLittiere/GoldenSunRecomp
+git clone --recurse-submodules https://github.com/Spacekillerz/GoldenSunRecomp
 scripts/bootstrap.sh       # once: apply patches, build the gba_recompile tool
 scripts/verify-inputs.sh   # check roms/golden_sun.gba and bios/gba_bios.bin
 scripts/regen.sh           # recompile BIOS + cartridge into C++

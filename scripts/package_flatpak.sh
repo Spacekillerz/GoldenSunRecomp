@@ -12,7 +12,7 @@ source "$(dirname "$0")/common.sh"
 GENERATE_ONLY=0
 [[ "${1:-}" == "--generate-only" ]] && GENERATE_ONLY=1
 
-APP_ID="io.github.roblittiere.GoldenSunRecomp"
+APP_ID="io.github.spacekillerz.GoldenSunRecomp"
 NAME="Golden Sun Recomp"
 SUMMARY="Builds Golden Sun natively from your own ROM"
 BUNDLE="GoldenSunRecomp.flatpak"
