@@ -14,6 +14,10 @@ gbarecomp matches native RAM fragments by content at run time, so the declared
 address only steers discovery. The ARM routines the game copies into its IWRAM
 heap, and the three self-patched forms of its sound mixer, get the same
 treatment. Rerun after changing the extractor or the seeds.
+
+In the cartridge and the overlays alike, the finder stops at two Thumb idioms,
+and whatever follows would be interpreted: inline calls through r12, and the
+switch tables placed right after their `mov pc`. Both are seeded here.
 """
 import json
 import sys
@@ -35,6 +39,9 @@ MIXER_ENTRIES = (0x7C8, 0x81C, 0x820, 0x828)
 HEADER_ENTRIES = 6
 THUNK = 0x47204C00  # ldr r4, [pc, #0]; bx r4
 MOV_LR_PC = 0xE1A0E00F
+THUMB_MOV_R12_PC = 0x46FC
+THUMB_CODE_END = 0x100000  # the cartridge's code ends below this ROM offset
+SWITCH_REACH = 0x2000      # furthest a case sits from its switch
 
 # ARM routines DMA-copied into the IWRAM heap before each call; they never run
 # from the cartridge, so nothing reaches them without a seed.
@@ -93,6 +100,44 @@ def header_and_pointer_entries(code):
     return found
 
 
+def is_thumb_bx(op):
+    return op & 0xFF87 == 0x4700
+
+
+def inline_call_returns(code):
+    """Offsets after `mov r12, pc; bx rN` (decomp macro .call_via): the RAM
+    routine returns there with `add r12, #1; bx r12`."""
+    return {off + 4 for off in range(0, len(code) - 5, 4)
+            if u16(code, off) == THUMB_MOV_R12_PC and is_thumb_bx(u16(code, off + 2))}
+
+
+def switch_cases(code, base):
+    """Offsets of the cases of every `mov pc, rN` switch. `code` is linked at
+    `base`. The table starts at the next word and ends where its first case
+    begins, so its size needs no guess."""
+    found = set()
+    for site in range(0, len(code) - 1, 2):
+        if u16(code, site) & 0xFF87 != 0x4687:
+            continue
+        table = (site + 5) & ~3
+        # One switch keeps the table's own address in front of the table.
+        if table + 4 <= len(code) and u32(code, table) == base + table + 4:
+            table += 4
+        cases, pos, end = [], table, len(code)
+        while pos + 4 <= end:
+            case = u32(code, pos) - base
+            if case % 2 or not 0 <= case < len(code) or abs(case - site) > SWITCH_REACH \
+                    or table <= case < pos + 4:
+                break
+            cases.append(case)
+            if case > table:
+                end = min(end, case)
+            pos += 4
+        if len(cases) >= 3:
+            found.update(cases)
+    return found
+
+
 def decomp_entries(path):
     cartridge, overlays = set(), {}
     for f in json.load(open(path))["functions"]:
@@ -130,7 +175,8 @@ def main():
                   f"source_start = {ROM_BASE + start:#010x}",
                   f"size = {size:#x}",
                   f'name = "overlay_{rom_offset:06x}"', ""]
-        modes = {off: "thumb" for off in header_and_pointer_entries(code)}
+        modes = {off: "thumb" for off in header_and_pointer_entries(code)
+                 | inline_call_returns(code) | switch_cases(code, RUN_BASE)}
         for address, mode in overlay_decomp.get(rom_offset, ()):
             if 0 <= address - RUN_BASE < size:
                 modes.setdefault(address - RUN_BASE, mode)
@@ -169,6 +215,9 @@ def main():
         for entry in MIXER_ENTRIES:
             extra_func(lines, fake + entry, "arm", f"mixer{variant}_{0x03000000 + entry:08x}")
 
+    cartridge_code = image[:THUMB_CODE_END]
+    for off in inline_call_returns(cartridge_code) | switch_cases(cartridge_code, ROM_BASE):
+        cartridge.add((ROM_BASE + off, "thumb"))
     for address, mode in sorted(cartridge):
         extra_func(lines, address, mode)
 

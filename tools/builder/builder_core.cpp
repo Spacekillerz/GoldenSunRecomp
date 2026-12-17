@@ -42,7 +42,7 @@ const GameSpec kSpec = {
     /* bios_sha1   */ "300c20df6731a33952ded8c436f7f186d25d3492",
     /* game_toml   */ "game.toml",
     /* save_name   */ "golden_sun.sav",
-    /* app_version */ "1",
+    /* app_version */ "2",
 };
 
 // Generated C (~815 MB), the build tree (~775 MB) and the linker's peak.

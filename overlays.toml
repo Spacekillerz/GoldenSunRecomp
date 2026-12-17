@@ -270,6 +270,11 @@ mode = "thumb"
 name = "ovl_77a7c8_020081c4"
 
 [[extra_func]]
+addr = 0x0205020c
+mode = "thumb"
+name = "ovl_77a7c8_0200820c"
+
+[[extra_func]]
 addr = 0x02050250
 mode = "thumb"
 name = "ovl_77a7c8_02008250"
@@ -318,6 +323,51 @@ name = "ovl_77a7c8_02008350"
 addr = 0x0205037c
 mode = "thumb"
 name = "ovl_77a7c8_0200837c"
+
+[[extra_func]]
+addr = 0x02050418
+mode = "thumb"
+name = "ovl_77a7c8_02008418"
+
+[[extra_func]]
+addr = 0x02050430
+mode = "thumb"
+name = "ovl_77a7c8_02008430"
+
+[[extra_func]]
+addr = 0x0205043e
+mode = "thumb"
+name = "ovl_77a7c8_0200843e"
+
+[[extra_func]]
+addr = 0x02050442
+mode = "thumb"
+name = "ovl_77a7c8_02008442"
+
+[[extra_func]]
+addr = 0x02050446
+mode = "thumb"
+name = "ovl_77a7c8_02008446"
+
+[[extra_func]]
+addr = 0x0205044a
+mode = "thumb"
+name = "ovl_77a7c8_0200844a"
+
+[[extra_func]]
+addr = 0x0205044e
+mode = "thumb"
+name = "ovl_77a7c8_0200844e"
+
+[[extra_func]]
+addr = 0x02050452
+mode = "thumb"
+name = "ovl_77a7c8_02008452"
+
+[[extra_func]]
+addr = 0x02050456
+mode = "thumb"
+name = "ovl_77a7c8_02008456"
 
 [[extra_func]]
 addr = 0x020504a0
@@ -378,6 +428,91 @@ name = "ovl_77a7c8_020086dc"
 addr = 0x020506ec
 mode = "thumb"
 name = "ovl_77a7c8_020086ec"
+
+[[extra_func]]
+addr = 0x02050908
+mode = "thumb"
+name = "ovl_77a7c8_02008908"
+
+[[extra_func]]
+addr = 0x02050922
+mode = "thumb"
+name = "ovl_77a7c8_02008922"
+
+[[extra_func]]
+addr = 0x02050980
+mode = "thumb"
+name = "ovl_77a7c8_02008980"
+
+[[extra_func]]
+addr = 0x0205099a
+mode = "thumb"
+name = "ovl_77a7c8_0200899a"
+
+[[extra_func]]
+addr = 0x020509aa
+mode = "thumb"
+name = "ovl_77a7c8_020089aa"
+
+[[extra_func]]
+addr = 0x020509b0
+mode = "thumb"
+name = "ovl_77a7c8_020089b0"
+
+[[extra_func]]
+addr = 0x020509b6
+mode = "thumb"
+name = "ovl_77a7c8_020089b6"
+
+[[extra_func]]
+addr = 0x020509bc
+mode = "thumb"
+name = "ovl_77a7c8_020089bc"
+
+[[extra_func]]
+addr = 0x020509c2
+mode = "thumb"
+name = "ovl_77a7c8_020089c2"
+
+[[extra_func]]
+addr = 0x020509c8
+mode = "thumb"
+name = "ovl_77a7c8_020089c8"
+
+[[extra_func]]
+addr = 0x020509ce
+mode = "thumb"
+name = "ovl_77a7c8_020089ce"
+
+[[extra_func]]
+addr = 0x020509d4
+mode = "thumb"
+name = "ovl_77a7c8_020089d4"
+
+[[extra_func]]
+addr = 0x020509da
+mode = "thumb"
+name = "ovl_77a7c8_020089da"
+
+[[extra_func]]
+addr = 0x020509e0
+mode = "thumb"
+name = "ovl_77a7c8_020089e0"
+
+[[extra_func]]
+addr = 0x02050a0c
+mode = "thumb"
+name = "ovl_77a7c8_02008a0c"
+
+[[extra_func]]
+addr = 0x02050a12
+mode = "thumb"
+name = "ovl_77a7c8_02008a12"
+
+[[extra_func]]
+addr = 0x02050a18
+mode = "thumb"
+name = "ovl_77a7c8_02008a18"
 
 [[extra_func]]
 addr = 0x02050a8c
@@ -889,6 +1024,21 @@ name = "ovl_77dd1c_0200bc48"
 addr = 0x0205bce4
 mode = "thumb"
 name = "ovl_77dd1c_0200bce4"
+
+[[extra_func]]
+addr = 0x0205bdd0
+mode = "thumb"
+name = "ovl_77dd1c_0200bdd0"
+
+[[extra_func]]
+addr = 0x0205bdd6
+mode = "thumb"
+name = "ovl_77dd1c_0200bdd6"
+
+[[extra_func]]
+addr = 0x0205bddc
+mode = "thumb"
+name = "ovl_77dd1c_0200bddc"
 
 [[extra_func]]
 addr = 0x0205be18
@@ -2337,9 +2487,69 @@ mode = "thumb"
 name = "ovl_7892c8_02008070"
 
 [[extra_func]]
+addr = 0x02088118
+mode = "thumb"
+name = "ovl_7892c8_02008118"
+
+[[extra_func]]
+addr = 0x0208811c
+mode = "thumb"
+name = "ovl_7892c8_0200811c"
+
+[[extra_func]]
+addr = 0x02088120
+mode = "thumb"
+name = "ovl_7892c8_02008120"
+
+[[extra_func]]
+addr = 0x02088124
+mode = "thumb"
+name = "ovl_7892c8_02008124"
+
+[[extra_func]]
+addr = 0x02088128
+mode = "thumb"
+name = "ovl_7892c8_02008128"
+
+[[extra_func]]
 addr = 0x0208814c
 mode = "thumb"
 name = "ovl_7892c8_0200814c"
+
+[[extra_func]]
+addr = 0x0208820c
+mode = "thumb"
+name = "ovl_7892c8_0200820c"
+
+[[extra_func]]
+addr = 0x02088210
+mode = "thumb"
+name = "ovl_7892c8_02008210"
+
+[[extra_func]]
+addr = 0x02088214
+mode = "thumb"
+name = "ovl_7892c8_02008214"
+
+[[extra_func]]
+addr = 0x02088218
+mode = "thumb"
+name = "ovl_7892c8_02008218"
+
+[[extra_func]]
+addr = 0x0208821c
+mode = "thumb"
+name = "ovl_7892c8_0200821c"
+
+[[extra_func]]
+addr = 0x02088220
+mode = "thumb"
+name = "ovl_7892c8_02008220"
+
+[[extra_func]]
+addr = 0x02088224
+mode = "thumb"
+name = "ovl_7892c8_02008224"
 
 [[extra_func]]
 addr = 0x0208827c
@@ -2370,6 +2580,31 @@ name = "ovl_7892c8_02008574"
 addr = 0x020885cc
 mode = "thumb"
 name = "ovl_7892c8_020085cc"
+
+[[extra_func]]
+addr = 0x02088674
+mode = "thumb"
+name = "ovl_7892c8_02008674"
+
+[[extra_func]]
+addr = 0x0208868e
+mode = "thumb"
+name = "ovl_7892c8_0200868e"
+
+[[extra_func]]
+addr = 0x020886a0
+mode = "thumb"
+name = "ovl_7892c8_020086a0"
+
+[[extra_func]]
+addr = 0x020886a8
+mode = "thumb"
+name = "ovl_7892c8_020086a8"
+
+[[extra_func]]
+addr = 0x020886c6
+mode = "thumb"
+name = "ovl_7892c8_020086c6"
 
 [[extra_func]]
 addr = 0x020886e8
@@ -2465,6 +2700,26 @@ name = "ovl_7892c8_0200b2d0"
 addr = 0x0208b334
 mode = "thumb"
 name = "ovl_7892c8_0200b334"
+
+[[extra_func]]
+addr = 0x0208b408
+mode = "thumb"
+name = "ovl_7892c8_0200b408"
+
+[[extra_func]]
+addr = 0x0208b422
+mode = "thumb"
+name = "ovl_7892c8_0200b422"
+
+[[extra_func]]
+addr = 0x0208b42a
+mode = "thumb"
+name = "ovl_7892c8_0200b42a"
+
+[[extra_func]]
+addr = 0x0208b434
+mode = "thumb"
+name = "ovl_7892c8_0200b434"
 
 [[extra_func]]
 addr = 0x0208b45c
@@ -3374,6 +3629,36 @@ mode = "thumb"
 name = "ovl_78dee8_02008a24"
 
 [[extra_func]]
+addr = 0x020c0ab8
+mode = "thumb"
+name = "ovl_78dee8_02008ab8"
+
+[[extra_func]]
+addr = 0x020c0b10
+mode = "thumb"
+name = "ovl_78dee8_02008b10"
+
+[[extra_func]]
+addr = 0x020c0b1e
+mode = "thumb"
+name = "ovl_78dee8_02008b1e"
+
+[[extra_func]]
+addr = 0x020c0b42
+mode = "thumb"
+name = "ovl_78dee8_02008b42"
+
+[[extra_func]]
+addr = 0x020c0c30
+mode = "thumb"
+name = "ovl_78dee8_02008c30"
+
+[[extra_func]]
+addr = 0x020c0cda
+mode = "thumb"
+name = "ovl_78dee8_02008cda"
+
+[[extra_func]]
 addr = 0x020c0d1c
 mode = "thumb"
 name = "ovl_78dee8_02008d1c"
@@ -3701,6 +3986,16 @@ mode = "thumb"
 name = "ovl_791794_02008f64"
 
 [[extra_func]]
+addr = 0x020d0ffc
+mode = "thumb"
+name = "ovl_791794_02008ffc"
+
+[[extra_func]]
+addr = 0x020d100c
+mode = "thumb"
+name = "ovl_791794_0200900c"
+
+[[extra_func]]
 addr = 0x020d1084
 mode = "thumb"
 name = "ovl_791794_02009084"
@@ -3709,6 +4004,26 @@ name = "ovl_791794_02009084"
 addr = 0x020d10c4
 mode = "thumb"
 name = "ovl_791794_020090c4"
+
+[[extra_func]]
+addr = 0x020d1268
+mode = "thumb"
+name = "ovl_791794_02009268"
+
+[[extra_func]]
+addr = 0x020d1294
+mode = "thumb"
+name = "ovl_791794_02009294"
+
+[[extra_func]]
+addr = 0x020d12bc
+mode = "thumb"
+name = "ovl_791794_020092bc"
+
+[[extra_func]]
+addr = 0x020d12e0
+mode = "thumb"
+name = "ovl_791794_020092e0"
 
 [[extra_func]]
 addr = 0x020d135c
@@ -4333,6 +4648,21 @@ mode = "thumb"
 name = "ovl_794ac0_02008690"
 
 [[extra_func]]
+addr = 0x020e06f8
+mode = "thumb"
+name = "ovl_794ac0_020086f8"
+
+[[extra_func]]
+addr = 0x020e071a
+mode = "thumb"
+name = "ovl_794ac0_0200871a"
+
+[[extra_func]]
+addr = 0x020e0742
+mode = "thumb"
+name = "ovl_794ac0_02008742"
+
+[[extra_func]]
 addr = 0x020e07cc
 mode = "thumb"
 name = "ovl_794ac0_020087cc"
@@ -4448,6 +4778,46 @@ mode = "thumb"
 name = "ovl_794ac0_0200a564"
 
 [[extra_func]]
+addr = 0x020e25a4
+mode = "thumb"
+name = "ovl_794ac0_0200a5a4"
+
+[[extra_func]]
+addr = 0x020e25b8
+mode = "thumb"
+name = "ovl_794ac0_0200a5b8"
+
+[[extra_func]]
+addr = 0x020e25d8
+mode = "thumb"
+name = "ovl_794ac0_0200a5d8"
+
+[[extra_func]]
+addr = 0x020e25fe
+mode = "thumb"
+name = "ovl_794ac0_0200a5fe"
+
+[[extra_func]]
+addr = 0x020e2618
+mode = "thumb"
+name = "ovl_794ac0_0200a618"
+
+[[extra_func]]
+addr = 0x020e262c
+mode = "thumb"
+name = "ovl_794ac0_0200a62c"
+
+[[extra_func]]
+addr = 0x020e2652
+mode = "thumb"
+name = "ovl_794ac0_0200a652"
+
+[[extra_func]]
+addr = 0x020e2678
+mode = "thumb"
+name = "ovl_794ac0_0200a678"
+
+[[extra_func]]
 addr = 0x020e26e4
 mode = "thumb"
 name = "ovl_794ac0_0200a6e4"
@@ -4461,6 +4831,51 @@ name = "ovl_794ac0_0200a71c"
 addr = 0x020e2758
 mode = "thumb"
 name = "ovl_794ac0_0200a758"
+
+[[extra_func]]
+addr = 0x020e27b8
+mode = "thumb"
+name = "ovl_794ac0_0200a7b8"
+
+[[extra_func]]
+addr = 0x020e27d6
+mode = "thumb"
+name = "ovl_794ac0_0200a7d6"
+
+[[extra_func]]
+addr = 0x020e2840
+mode = "thumb"
+name = "ovl_794ac0_0200a840"
+
+[[extra_func]]
+addr = 0x020e289c
+mode = "thumb"
+name = "ovl_794ac0_0200a89c"
+
+[[extra_func]]
+addr = 0x020e296a
+mode = "thumb"
+name = "ovl_794ac0_0200a96a"
+
+[[extra_func]]
+addr = 0x020e2a12
+mode = "thumb"
+name = "ovl_794ac0_0200aa12"
+
+[[extra_func]]
+addr = 0x020e2ab2
+mode = "thumb"
+name = "ovl_794ac0_0200aab2"
+
+[[extra_func]]
+addr = 0x020e2b2c
+mode = "thumb"
+name = "ovl_794ac0_0200ab2c"
+
+[[extra_func]]
+addr = 0x020e2b92
+mode = "thumb"
+name = "ovl_794ac0_0200ab92"
 
 [[extra_func]]
 addr = 0x020e2ba0
@@ -6310,6 +6725,31 @@ mode = "thumb"
 name = "ovl_79e5c0_02008304"
 
 [[extra_func]]
+addr = 0x02140344
+mode = "thumb"
+name = "ovl_79e5c0_02008344"
+
+[[extra_func]]
+addr = 0x0214034a
+mode = "thumb"
+name = "ovl_79e5c0_0200834a"
+
+[[extra_func]]
+addr = 0x02140350
+mode = "thumb"
+name = "ovl_79e5c0_02008350"
+
+[[extra_func]]
+addr = 0x02140356
+mode = "thumb"
+name = "ovl_79e5c0_02008356"
+
+[[extra_func]]
+addr = 0x0214035c
+mode = "thumb"
+name = "ovl_79e5c0_0200835c"
+
+[[extra_func]]
 addr = 0x021403c8
 mode = "thumb"
 name = "ovl_79e5c0_020083c8"
@@ -7266,6 +7706,91 @@ mode = "thumb"
 name = "ovl_7a4370_020092f4"
 
 [[extra_func]]
+addr = 0x0217133c
+mode = "thumb"
+name = "ovl_7a4370_0200933c"
+
+[[extra_func]]
+addr = 0x0217134e
+mode = "thumb"
+name = "ovl_7a4370_0200934e"
+
+[[extra_func]]
+addr = 0x02171352
+mode = "thumb"
+name = "ovl_7a4370_02009352"
+
+[[extra_func]]
+addr = 0x02171364
+mode = "thumb"
+name = "ovl_7a4370_02009364"
+
+[[extra_func]]
+addr = 0x02171376
+mode = "thumb"
+name = "ovl_7a4370_02009376"
+
+[[extra_func]]
+addr = 0x021713b2
+mode = "thumb"
+name = "ovl_7a4370_020093b2"
+
+[[extra_func]]
+addr = 0x021713ca
+mode = "thumb"
+name = "ovl_7a4370_020093ca"
+
+[[extra_func]]
+addr = 0x021713e2
+mode = "thumb"
+name = "ovl_7a4370_020093e2"
+
+[[extra_func]]
+addr = 0x021713fa
+mode = "thumb"
+name = "ovl_7a4370_020093fa"
+
+[[extra_func]]
+addr = 0x02171412
+mode = "thumb"
+name = "ovl_7a4370_02009412"
+
+[[extra_func]]
+addr = 0x0217144a
+mode = "thumb"
+name = "ovl_7a4370_0200944a"
+
+[[extra_func]]
+addr = 0x02171478
+mode = "thumb"
+name = "ovl_7a4370_02009478"
+
+[[extra_func]]
+addr = 0x02171490
+mode = "thumb"
+name = "ovl_7a4370_02009490"
+
+[[extra_func]]
+addr = 0x021714a8
+mode = "thumb"
+name = "ovl_7a4370_020094a8"
+
+[[extra_func]]
+addr = 0x021714c0
+mode = "thumb"
+name = "ovl_7a4370_020094c0"
+
+[[extra_func]]
+addr = 0x021714f8
+mode = "thumb"
+name = "ovl_7a4370_020094f8"
+
+[[extra_func]]
+addr = 0x02171502
+mode = "thumb"
+name = "ovl_7a4370_02009502"
+
+[[extra_func]]
 addr = 0x0217152c
 mode = "thumb"
 name = "ovl_7a4370_0200952c"
@@ -7274,6 +7799,16 @@ name = "ovl_7a4370_0200952c"
 addr = 0x021715a0
 mode = "thumb"
 name = "ovl_7a4370_020095a0"
+
+[[extra_func]]
+addr = 0x02171664
+mode = "thumb"
+name = "ovl_7a4370_02009664"
+
+[[extra_func]]
+addr = 0x021716f8
+mode = "thumb"
+name = "ovl_7a4370_020096f8"
 
 [[extra_func]]
 addr = 0x0217172c
@@ -7507,6 +8042,16 @@ mode = "thumb"
 name = "ovl_7a5214_02009004"
 
 [[extra_func]]
+addr = 0x021790b0
+mode = "thumb"
+name = "ovl_7a5214_020090b0"
+
+[[extra_func]]
+addr = 0x021790c8
+mode = "thumb"
+name = "ovl_7a5214_020090c8"
+
+[[extra_func]]
 addr = 0x02179224
 mode = "thumb"
 name = "ovl_7a5214_02009224"
@@ -7522,6 +8067,71 @@ mode = "thumb"
 name = "ovl_7a5214_02009424"
 
 [[extra_func]]
+addr = 0x02179468
+mode = "thumb"
+name = "ovl_7a5214_02009468"
+
+[[extra_func]]
+addr = 0x02179480
+mode = "thumb"
+name = "ovl_7a5214_02009480"
+
+[[extra_func]]
+addr = 0x02179498
+mode = "thumb"
+name = "ovl_7a5214_02009498"
+
+[[extra_func]]
+addr = 0x021794b0
+mode = "thumb"
+name = "ovl_7a5214_020094b0"
+
+[[extra_func]]
+addr = 0x021794e8
+mode = "thumb"
+name = "ovl_7a5214_020094e8"
+
+[[extra_func]]
+addr = 0x021794f2
+mode = "thumb"
+name = "ovl_7a5214_020094f2"
+
+[[extra_func]]
+addr = 0x0217950a
+mode = "thumb"
+name = "ovl_7a5214_0200950a"
+
+[[extra_func]]
+addr = 0x02179522
+mode = "thumb"
+name = "ovl_7a5214_02009522"
+
+[[extra_func]]
+addr = 0x0217953a
+mode = "thumb"
+name = "ovl_7a5214_0200953a"
+
+[[extra_func]]
+addr = 0x02179552
+mode = "thumb"
+name = "ovl_7a5214_02009552"
+
+[[extra_func]]
+addr = 0x0217958a
+mode = "thumb"
+name = "ovl_7a5214_0200958a"
+
+[[extra_func]]
+addr = 0x02179594
+mode = "thumb"
+name = "ovl_7a5214_02009594"
+
+[[extra_func]]
+addr = 0x0217959c
+mode = "thumb"
+name = "ovl_7a5214_0200959c"
+
+[[extra_func]]
 addr = 0x021795ac
 mode = "thumb"
 name = "ovl_7a5214_020095ac"
@@ -7530,6 +8140,21 @@ name = "ovl_7a5214_020095ac"
 addr = 0x0217962c
 mode = "thumb"
 name = "ovl_7a5214_0200962c"
+
+[[extra_func]]
+addr = 0x02179710
+mode = "thumb"
+name = "ovl_7a5214_02009710"
+
+[[extra_func]]
+addr = 0x021797aa
+mode = "thumb"
+name = "ovl_7a5214_020097aa"
+
+[[extra_func]]
+addr = 0x021797b2
+mode = "thumb"
+name = "ovl_7a5214_020097b2"
 
 [[extra_func]]
 addr = 0x021797ec
@@ -8063,6 +8688,11 @@ name = "ovl_7a7298_0200954c"
 addr = 0x021915b4
 mode = "thumb"
 name = "ovl_7a7298_020095b4"
+
+[[extra_func]]
+addr = 0x021915d4
+mode = "thumb"
+name = "ovl_7a7298_020095d4"
 
 [[extra_func]]
 addr = 0x021916ac
@@ -8807,6 +9437,56 @@ mode = "thumb"
 name = "ovl_7aa430_020092e0"
 
 [[extra_func]]
+addr = 0x021a13e4
+mode = "thumb"
+name = "ovl_7aa430_020093e4"
+
+[[extra_func]]
+addr = 0x021a13f4
+mode = "thumb"
+name = "ovl_7aa430_020093f4"
+
+[[extra_func]]
+addr = 0x021a1416
+mode = "thumb"
+name = "ovl_7aa430_02009416"
+
+[[extra_func]]
+addr = 0x021a144a
+mode = "thumb"
+name = "ovl_7aa430_0200944a"
+
+[[extra_func]]
+addr = 0x021a163c
+mode = "thumb"
+name = "ovl_7aa430_0200963c"
+
+[[extra_func]]
+addr = 0x021a1640
+mode = "thumb"
+name = "ovl_7aa430_02009640"
+
+[[extra_func]]
+addr = 0x021a1648
+mode = "thumb"
+name = "ovl_7aa430_02009648"
+
+[[extra_func]]
+addr = 0x021a1694
+mode = "thumb"
+name = "ovl_7aa430_02009694"
+
+[[extra_func]]
+addr = 0x021a170a
+mode = "thumb"
+name = "ovl_7aa430_0200970a"
+
+[[extra_func]]
+addr = 0x021a1718
+mode = "thumb"
+name = "ovl_7aa430_02009718"
+
+[[extra_func]]
 addr = 0x021a1730
 mode = "thumb"
 name = "ovl_7aa430_02009730"
@@ -8847,6 +9527,26 @@ mode = "thumb"
 name = "ovl_7aa430_02009cb4"
 
 [[extra_func]]
+addr = 0x021a1d44
+mode = "thumb"
+name = "ovl_7aa430_02009d44"
+
+[[extra_func]]
+addr = 0x021a1d50
+mode = "thumb"
+name = "ovl_7aa430_02009d50"
+
+[[extra_func]]
+addr = 0x021a1d98
+mode = "thumb"
+name = "ovl_7aa430_02009d98"
+
+[[extra_func]]
+addr = 0x021a1dac
+mode = "thumb"
+name = "ovl_7aa430_02009dac"
+
+[[extra_func]]
 addr = 0x021a1df8
 mode = "thumb"
 name = "ovl_7aa430_02009df8"
@@ -8865,6 +9565,11 @@ name = "ovl_7aa430_02009fe8"
 addr = 0x021a2030
 mode = "thumb"
 name = "ovl_7aa430_0200a030"
+
+[[extra_func]]
+addr = 0x021a2348
+mode = "thumb"
+name = "ovl_7aa430_0200a348"
 
 [[extra_func]]
 addr = 0x021a2370
@@ -9298,6 +10003,96 @@ mode = "thumb"
 name = "ovl_7ac2d8_0200bd20"
 
 [[extra_func]]
+addr = 0x021abdf4
+mode = "thumb"
+name = "ovl_7ac2d8_0200bdf4"
+
+[[extra_func]]
+addr = 0x021abe16
+mode = "thumb"
+name = "ovl_7ac2d8_0200be16"
+
+[[extra_func]]
+addr = 0x021abe1e
+mode = "thumb"
+name = "ovl_7ac2d8_0200be1e"
+
+[[extra_func]]
+addr = 0x021abe2a
+mode = "thumb"
+name = "ovl_7ac2d8_0200be2a"
+
+[[extra_func]]
+addr = 0x021abf10
+mode = "thumb"
+name = "ovl_7ac2d8_0200bf10"
+
+[[extra_func]]
+addr = 0x021abf56
+mode = "thumb"
+name = "ovl_7ac2d8_0200bf56"
+
+[[extra_func]]
+addr = 0x021abfac
+mode = "thumb"
+name = "ovl_7ac2d8_0200bfac"
+
+[[extra_func]]
+addr = 0x021ac0f0
+mode = "thumb"
+name = "ovl_7ac2d8_0200c0f0"
+
+[[extra_func]]
+addr = 0x021ac1a4
+mode = "thumb"
+name = "ovl_7ac2d8_0200c1a4"
+
+[[extra_func]]
+addr = 0x021ac1f4
+mode = "thumb"
+name = "ovl_7ac2d8_0200c1f4"
+
+[[extra_func]]
+addr = 0x021ac264
+mode = "thumb"
+name = "ovl_7ac2d8_0200c264"
+
+[[extra_func]]
+addr = 0x021ac34a
+mode = "thumb"
+name = "ovl_7ac2d8_0200c34a"
+
+[[extra_func]]
+addr = 0x021ac37c
+mode = "thumb"
+name = "ovl_7ac2d8_0200c37c"
+
+[[extra_func]]
+addr = 0x021ac380
+mode = "thumb"
+name = "ovl_7ac2d8_0200c380"
+
+[[extra_func]]
+addr = 0x021ac388
+mode = "thumb"
+name = "ovl_7ac2d8_0200c388"
+
+[[extra_func]]
+addr = 0x021ac47c
+mode = "thumb"
+name = "ovl_7ac2d8_0200c47c"
+
+[[extra_func]]
+addr = 0x021ac4b6
+mode = "thumb"
+name = "ovl_7ac2d8_0200c4b6"
+
+[[extra_func]]
+addr = 0x021ac5ac
+mode = "thumb"
+name = "ovl_7ac2d8_0200c5ac"
+
+[[extra_func]]
 addr = 0x021aca08
 mode = "thumb"
 name = "ovl_7ac2d8_0200ca08"
@@ -9348,6 +10143,26 @@ mode = "thumb"
 name = "ovl_7ac2d8_0200d244"
 
 [[extra_func]]
+addr = 0x021ad2d4
+mode = "thumb"
+name = "ovl_7ac2d8_0200d2d4"
+
+[[extra_func]]
+addr = 0x021ad2e0
+mode = "thumb"
+name = "ovl_7ac2d8_0200d2e0"
+
+[[extra_func]]
+addr = 0x021ad328
+mode = "thumb"
+name = "ovl_7ac2d8_0200d328"
+
+[[extra_func]]
+addr = 0x021ad33c
+mode = "thumb"
+name = "ovl_7ac2d8_0200d33c"
+
+[[extra_func]]
 addr = 0x021ad388
 mode = "thumb"
 name = "ovl_7ac2d8_0200d388"
@@ -9366,6 +10181,11 @@ name = "ovl_7ac2d8_0200d578"
 addr = 0x021ad5c0
 mode = "thumb"
 name = "ovl_7ac2d8_0200d5c0"
+
+[[extra_func]]
+addr = 0x021ad8d8
+mode = "thumb"
+name = "ovl_7ac2d8_0200d8d8"
 
 [[extra_func]]
 addr = 0x021ad900
@@ -10111,6 +10931,36 @@ mode = "thumb"
 name = "ovl_7b4558_0200a500"
 
 [[extra_func]]
+addr = 0x021c28e4
+mode = "thumb"
+name = "ovl_7b4558_0200a8e4"
+
+[[extra_func]]
+addr = 0x021c296e
+mode = "thumb"
+name = "ovl_7b4558_0200a96e"
+
+[[extra_func]]
+addr = 0x021c29ba
+mode = "thumb"
+name = "ovl_7b4558_0200a9ba"
+
+[[extra_func]]
+addr = 0x021c2b2c
+mode = "thumb"
+name = "ovl_7b4558_0200ab2c"
+
+[[extra_func]]
+addr = 0x021c2b50
+mode = "thumb"
+name = "ovl_7b4558_0200ab50"
+
+[[extra_func]]
+addr = 0x021c2b56
+mode = "thumb"
+name = "ovl_7b4558_0200ab56"
+
+[[extra_func]]
 addr = 0x021c2ba4
 mode = "thumb"
 name = "ovl_7b4558_0200aba4"
@@ -10255,6 +11105,41 @@ name = "ovl_7b6668_02008de8"
 addr = 0x021c8e4c
 mode = "thumb"
 name = "ovl_7b6668_02008e4c"
+
+[[extra_func]]
+addr = 0x021c8e8c
+mode = "thumb"
+name = "ovl_7b6668_02008e8c"
+
+[[extra_func]]
+addr = 0x021c8e9e
+mode = "thumb"
+name = "ovl_7b6668_02008e9e"
+
+[[extra_func]]
+addr = 0x021c8eaa
+mode = "thumb"
+name = "ovl_7b6668_02008eaa"
+
+[[extra_func]]
+addr = 0x021c8eb6
+mode = "thumb"
+name = "ovl_7b6668_02008eb6"
+
+[[extra_func]]
+addr = 0x021c8ec8
+mode = "thumb"
+name = "ovl_7b6668_02008ec8"
+
+[[extra_func]]
+addr = 0x021c8eda
+mode = "thumb"
+name = "ovl_7b6668_02008eda"
+
+[[extra_func]]
+addr = 0x021c8eec
+mode = "thumb"
+name = "ovl_7b6668_02008eec"
 
 [[extra_func]]
 addr = 0x021c8f30
@@ -11141,6 +12026,16 @@ mode = "thumb"
 name = "ovl_7b9cb4_0200b738"
 
 [[extra_func]]
+addr = 0x021eb7cc
+mode = "thumb"
+name = "ovl_7b9cb4_0200b7cc"
+
+[[extra_func]]
+addr = 0x021eb7f0
+mode = "thumb"
+name = "ovl_7b9cb4_0200b7f0"
+
+[[extra_func]]
 addr = 0x021eb850
 mode = "thumb"
 name = "ovl_7b9cb4_0200b850"
@@ -11543,6 +12438,21 @@ mode = "thumb"
 name = "ovl_7bdeb0_02009984"
 
 [[extra_func]]
+addr = 0x021f99e0
+mode = "thumb"
+name = "ovl_7bdeb0_020099e0"
+
+[[extra_func]]
+addr = 0x021f9a02
+mode = "thumb"
+name = "ovl_7bdeb0_02009a02"
+
+[[extra_func]]
+addr = 0x021f9a64
+mode = "thumb"
+name = "ovl_7bdeb0_02009a64"
+
+[[extra_func]]
 addr = 0x021f9bfc
 mode = "thumb"
 name = "ovl_7bdeb0_02009bfc"
@@ -11773,6 +12683,26 @@ addr = 0x02200ca0
 mode = "thumb"
 name = "ovl_7bf5a8_02008ca0"
 
+[[extra_func]]
+addr = 0x02200dd4
+mode = "thumb"
+name = "ovl_7bf5a8_02008dd4"
+
+[[extra_func]]
+addr = 0x02200e1c
+mode = "thumb"
+name = "ovl_7bf5a8_02008e1c"
+
+[[extra_func]]
+addr = 0x02200ee0
+mode = "thumb"
+name = "ovl_7bf5a8_02008ee0"
+
+[[extra_func]]
+addr = 0x02200f08
+mode = "thumb"
+name = "ovl_7bf5a8_02008f08"
+
 [[code_copy]]
 runtime_start = 0x02208000
 source_start = 0x089c8000
@@ -11978,6 +12908,31 @@ name = "ovl_7c097c_02009ed8"
 addr = 0x02209f14
 mode = "thumb"
 name = "ovl_7c097c_02009f14"
+
+[[extra_func]]
+addr = 0x02209f3c
+mode = "thumb"
+name = "ovl_7c097c_02009f3c"
+
+[[extra_func]]
+addr = 0x02209f58
+mode = "thumb"
+name = "ovl_7c097c_02009f58"
+
+[[extra_func]]
+addr = 0x02209f84
+mode = "thumb"
+name = "ovl_7c097c_02009f84"
+
+[[extra_func]]
+addr = 0x02209fb0
+mode = "thumb"
+name = "ovl_7c097c_02009fb0"
+
+[[extra_func]]
+addr = 0x02209fdc
+mode = "thumb"
+name = "ovl_7c097c_02009fdc"
 
 [[extra_func]]
 addr = 0x0220a008
@@ -13022,9 +13977,69 @@ mode = "thumb"
 name = "ovl_7c7b9c_020080c4"
 
 [[extra_func]]
+addr = 0x0224010c
+mode = "thumb"
+name = "ovl_7c7b9c_0200810c"
+
+[[extra_func]]
+addr = 0x0224012c
+mode = "thumb"
+name = "ovl_7c7b9c_0200812c"
+
+[[extra_func]]
+addr = 0x022401aa
+mode = "thumb"
+name = "ovl_7c7b9c_020081aa"
+
+[[extra_func]]
+addr = 0x022401d4
+mode = "thumb"
+name = "ovl_7c7b9c_020081d4"
+
+[[extra_func]]
+addr = 0x022401dc
+mode = "thumb"
+name = "ovl_7c7b9c_020081dc"
+
+[[extra_func]]
+addr = 0x02240214
+mode = "thumb"
+name = "ovl_7c7b9c_02008214"
+
+[[extra_func]]
 addr = 0x022402ec
 mode = "thumb"
 name = "ovl_7c7b9c_020082ec"
+
+[[extra_func]]
+addr = 0x02240334
+mode = "thumb"
+name = "ovl_7c7b9c_02008334"
+
+[[extra_func]]
+addr = 0x02240354
+mode = "thumb"
+name = "ovl_7c7b9c_02008354"
+
+[[extra_func]]
+addr = 0x022403d2
+mode = "thumb"
+name = "ovl_7c7b9c_020083d2"
+
+[[extra_func]]
+addr = 0x022403fe
+mode = "thumb"
+name = "ovl_7c7b9c_020083fe"
+
+[[extra_func]]
+addr = 0x02240406
+mode = "thumb"
+name = "ovl_7c7b9c_02008406"
+
+[[extra_func]]
+addr = 0x0224043e
+mode = "thumb"
+name = "ovl_7c7b9c_0200843e"
 
 [[extra_func]]
 addr = 0x02240514
@@ -13042,9 +14057,109 @@ mode = "thumb"
 name = "ovl_7c7b9c_02008598"
 
 [[extra_func]]
+addr = 0x022405dc
+mode = "thumb"
+name = "ovl_7c7b9c_020085dc"
+
+[[extra_func]]
+addr = 0x022405f4
+mode = "thumb"
+name = "ovl_7c7b9c_020085f4"
+
+[[extra_func]]
+addr = 0x022405fa
+mode = "thumb"
+name = "ovl_7c7b9c_020085fa"
+
+[[extra_func]]
+addr = 0x0224061c
+mode = "thumb"
+name = "ovl_7c7b9c_0200861c"
+
+[[extra_func]]
+addr = 0x02240622
+mode = "thumb"
+name = "ovl_7c7b9c_02008622"
+
+[[extra_func]]
+addr = 0x0224069a
+mode = "thumb"
+name = "ovl_7c7b9c_0200869a"
+
+[[extra_func]]
+addr = 0x022406a0
+mode = "thumb"
+name = "ovl_7c7b9c_020086a0"
+
+[[extra_func]]
+addr = 0x022406e2
+mode = "thumb"
+name = "ovl_7c7b9c_020086e2"
+
+[[extra_func]]
+addr = 0x022406e8
+mode = "thumb"
+name = "ovl_7c7b9c_020086e8"
+
+[[extra_func]]
+addr = 0x02240704
+mode = "thumb"
+name = "ovl_7c7b9c_02008704"
+
+[[extra_func]]
 addr = 0x02240724
 mode = "thumb"
 name = "ovl_7c7b9c_02008724"
+
+[[extra_func]]
+addr = 0x02240768
+mode = "thumb"
+name = "ovl_7c7b9c_02008768"
+
+[[extra_func]]
+addr = 0x02240780
+mode = "thumb"
+name = "ovl_7c7b9c_02008780"
+
+[[extra_func]]
+addr = 0x02240786
+mode = "thumb"
+name = "ovl_7c7b9c_02008786"
+
+[[extra_func]]
+addr = 0x022407aa
+mode = "thumb"
+name = "ovl_7c7b9c_020087aa"
+
+[[extra_func]]
+addr = 0x022407b0
+mode = "thumb"
+name = "ovl_7c7b9c_020087b0"
+
+[[extra_func]]
+addr = 0x02240826
+mode = "thumb"
+name = "ovl_7c7b9c_02008826"
+
+[[extra_func]]
+addr = 0x0224082c
+mode = "thumb"
+name = "ovl_7c7b9c_0200882c"
+
+[[extra_func]]
+addr = 0x02240866
+mode = "thumb"
+name = "ovl_7c7b9c_02008866"
+
+[[extra_func]]
+addr = 0x0224086c
+mode = "thumb"
+name = "ovl_7c7b9c_0200886c"
+
+[[extra_func]]
+addr = 0x02240888
+mode = "thumb"
+name = "ovl_7c7b9c_02008888"
 
 [[extra_func]]
 addr = 0x0224089c
@@ -13147,6 +14262,66 @@ mode = "thumb"
 name = "ovl_7c7b9c_02009444"
 
 [[extra_func]]
+addr = 0x02241558
+mode = "thumb"
+name = "ovl_7c7b9c_02009558"
+
+[[extra_func]]
+addr = 0x02241570
+mode = "thumb"
+name = "ovl_7c7b9c_02009570"
+
+[[extra_func]]
+addr = 0x02241586
+mode = "thumb"
+name = "ovl_7c7b9c_02009586"
+
+[[extra_func]]
+addr = 0x0224158c
+mode = "thumb"
+name = "ovl_7c7b9c_0200958c"
+
+[[extra_func]]
+addr = 0x02241592
+mode = "thumb"
+name = "ovl_7c7b9c_02009592"
+
+[[extra_func]]
+addr = 0x02241598
+mode = "thumb"
+name = "ovl_7c7b9c_02009598"
+
+[[extra_func]]
+addr = 0x0224159e
+mode = "thumb"
+name = "ovl_7c7b9c_0200959e"
+
+[[extra_func]]
+addr = 0x022415a4
+mode = "thumb"
+name = "ovl_7c7b9c_020095a4"
+
+[[extra_func]]
+addr = 0x022415b4
+mode = "thumb"
+name = "ovl_7c7b9c_020095b4"
+
+[[extra_func]]
+addr = 0x022415ba
+mode = "thumb"
+name = "ovl_7c7b9c_020095ba"
+
+[[extra_func]]
+addr = 0x022415ca
+mode = "thumb"
+name = "ovl_7c7b9c_020095ca"
+
+[[extra_func]]
+addr = 0x022415d0
+mode = "thumb"
+name = "ovl_7c7b9c_020095d0"
+
+[[extra_func]]
 addr = 0x02241684
 mode = "thumb"
 name = "ovl_7c7b9c_02009684"
@@ -13225,6 +14400,46 @@ name = "ovl_7c7b9c_0200ab7c"
 addr = 0x02242c84
 mode = "thumb"
 name = "ovl_7c7b9c_0200ac84"
+
+[[extra_func]]
+addr = 0x02242f2c
+mode = "thumb"
+name = "ovl_7c7b9c_0200af2c"
+
+[[extra_func]]
+addr = 0x02242f40
+mode = "thumb"
+name = "ovl_7c7b9c_0200af40"
+
+[[extra_func]]
+addr = 0x02242f5e
+mode = "thumb"
+name = "ovl_7c7b9c_0200af5e"
+
+[[extra_func]]
+addr = 0x02242f70
+mode = "thumb"
+name = "ovl_7c7b9c_0200af70"
+
+[[extra_func]]
+addr = 0x02242f80
+mode = "thumb"
+name = "ovl_7c7b9c_0200af80"
+
+[[extra_func]]
+addr = 0x02242f90
+mode = "thumb"
+name = "ovl_7c7b9c_0200af90"
+
+[[extra_func]]
+addr = 0x02242fa0
+mode = "thumb"
+name = "ovl_7c7b9c_0200afa0"
+
+[[extra_func]]
+addr = 0x02242fb8
+mode = "thumb"
+name = "ovl_7c7b9c_0200afb8"
 
 [[extra_func]]
 addr = 0x02243150
@@ -13418,6 +14633,41 @@ mode = "thumb"
 name = "ovl_7ca63c_02008240"
 
 [[extra_func]]
+addr = 0x02248318
+mode = "thumb"
+name = "ovl_7ca63c_02008318"
+
+[[extra_func]]
+addr = 0x02248368
+mode = "thumb"
+name = "ovl_7ca63c_02008368"
+
+[[extra_func]]
+addr = 0x0224837e
+mode = "thumb"
+name = "ovl_7ca63c_0200837e"
+
+[[extra_func]]
+addr = 0x02248398
+mode = "thumb"
+name = "ovl_7ca63c_02008398"
+
+[[extra_func]]
+addr = 0x022483b2
+mode = "thumb"
+name = "ovl_7ca63c_020083b2"
+
+[[extra_func]]
+addr = 0x022483cc
+mode = "thumb"
+name = "ovl_7ca63c_020083cc"
+
+[[extra_func]]
+addr = 0x022483d0
+mode = "thumb"
+name = "ovl_7ca63c_020083d0"
+
+[[extra_func]]
 addr = 0x0224840c
 mode = "thumb"
 name = "ovl_7ca63c_0200840c"
@@ -13539,6 +14789,51 @@ mode = "thumb"
 name = "ovl_7cb2c0_0200812c"
 
 [[extra_func]]
+addr = 0x02250184
+mode = "thumb"
+name = "ovl_7cb2c0_02008184"
+
+[[extra_func]]
+addr = 0x0225018c
+mode = "thumb"
+name = "ovl_7cb2c0_0200818c"
+
+[[extra_func]]
+addr = 0x02250192
+mode = "thumb"
+name = "ovl_7cb2c0_02008192"
+
+[[extra_func]]
+addr = 0x022501b6
+mode = "thumb"
+name = "ovl_7cb2c0_020081b6"
+
+[[extra_func]]
+addr = 0x022501e6
+mode = "thumb"
+name = "ovl_7cb2c0_020081e6"
+
+[[extra_func]]
+addr = 0x02250218
+mode = "thumb"
+name = "ovl_7cb2c0_02008218"
+
+[[extra_func]]
+addr = 0x02250250
+mode = "thumb"
+name = "ovl_7cb2c0_02008250"
+
+[[extra_func]]
+addr = 0x02250270
+mode = "thumb"
+name = "ovl_7cb2c0_02008270"
+
+[[extra_func]]
+addr = 0x02250278
+mode = "thumb"
+name = "ovl_7cb2c0_02008278"
+
+[[extra_func]]
 addr = 0x02250284
 mode = "thumb"
 name = "ovl_7cb2c0_02008284"
@@ -13569,9 +14864,69 @@ mode = "thumb"
 name = "ovl_7cb2c0_0200837c"
 
 [[extra_func]]
+addr = 0x022503fc
+mode = "thumb"
+name = "ovl_7cb2c0_020083fc"
+
+[[extra_func]]
+addr = 0x0225047c
+mode = "thumb"
+name = "ovl_7cb2c0_0200847c"
+
+[[extra_func]]
+addr = 0x02250480
+mode = "thumb"
+name = "ovl_7cb2c0_02008480"
+
+[[extra_func]]
+addr = 0x022504b2
+mode = "thumb"
+name = "ovl_7cb2c0_020084b2"
+
+[[extra_func]]
+addr = 0x02250506
+mode = "thumb"
+name = "ovl_7cb2c0_02008506"
+
+[[extra_func]]
+addr = 0x0225050a
+mode = "thumb"
+name = "ovl_7cb2c0_0200850a"
+
+[[extra_func]]
 addr = 0x0225054c
 mode = "thumb"
 name = "ovl_7cb2c0_0200854c"
+
+[[extra_func]]
+addr = 0x022505c4
+mode = "thumb"
+name = "ovl_7cb2c0_020085c4"
+
+[[extra_func]]
+addr = 0x022505f0
+mode = "thumb"
+name = "ovl_7cb2c0_020085f0"
+
+[[extra_func]]
+addr = 0x02250602
+mode = "thumb"
+name = "ovl_7cb2c0_02008602"
+
+[[extra_func]]
+addr = 0x02250624
+mode = "thumb"
+name = "ovl_7cb2c0_02008624"
+
+[[extra_func]]
+addr = 0x02250628
+mode = "thumb"
+name = "ovl_7cb2c0_02008628"
+
+[[extra_func]]
+addr = 0x0225062c
+mode = "thumb"
+name = "ovl_7cb2c0_0200862c"
 
 [[extra_func]]
 addr = 0x02250670
@@ -13789,6 +15144,126 @@ mode = "thumb"
 name = "ovl_7cb2c0_0200aff0"
 
 [[extra_func]]
+addr = 0x02253088
+mode = "thumb"
+name = "ovl_7cb2c0_0200b088"
+
+[[extra_func]]
+addr = 0x022530b2
+mode = "thumb"
+name = "ovl_7cb2c0_0200b0b2"
+
+[[extra_func]]
+addr = 0x022530b8
+mode = "thumb"
+name = "ovl_7cb2c0_0200b0b8"
+
+[[extra_func]]
+addr = 0x022530d6
+mode = "thumb"
+name = "ovl_7cb2c0_0200b0d6"
+
+[[extra_func]]
+addr = 0x02253168
+mode = "thumb"
+name = "ovl_7cb2c0_0200b168"
+
+[[extra_func]]
+addr = 0x0225316e
+mode = "thumb"
+name = "ovl_7cb2c0_0200b16e"
+
+[[extra_func]]
+addr = 0x02253174
+mode = "thumb"
+name = "ovl_7cb2c0_0200b174"
+
+[[extra_func]]
+addr = 0x0225317a
+mode = "thumb"
+name = "ovl_7cb2c0_0200b17a"
+
+[[extra_func]]
+addr = 0x02253190
+mode = "thumb"
+name = "ovl_7cb2c0_0200b190"
+
+[[extra_func]]
+addr = 0x022531a6
+mode = "thumb"
+name = "ovl_7cb2c0_0200b1a6"
+
+[[extra_func]]
+addr = 0x022531ac
+mode = "thumb"
+name = "ovl_7cb2c0_0200b1ac"
+
+[[extra_func]]
+addr = 0x022531b2
+mode = "thumb"
+name = "ovl_7cb2c0_0200b1b2"
+
+[[extra_func]]
+addr = 0x022531b8
+mode = "thumb"
+name = "ovl_7cb2c0_0200b1b8"
+
+[[extra_func]]
+addr = 0x0225320e
+mode = "thumb"
+name = "ovl_7cb2c0_0200b20e"
+
+[[extra_func]]
+addr = 0x02253214
+mode = "thumb"
+name = "ovl_7cb2c0_0200b214"
+
+[[extra_func]]
+addr = 0x02253254
+mode = "thumb"
+name = "ovl_7cb2c0_0200b254"
+
+[[extra_func]]
+addr = 0x0225325a
+mode = "thumb"
+name = "ovl_7cb2c0_0200b25a"
+
+[[extra_func]]
+addr = 0x022532aa
+mode = "thumb"
+name = "ovl_7cb2c0_0200b2aa"
+
+[[extra_func]]
+addr = 0x022532b0
+mode = "thumb"
+name = "ovl_7cb2c0_0200b2b0"
+
+[[extra_func]]
+addr = 0x022532e4
+mode = "thumb"
+name = "ovl_7cb2c0_0200b2e4"
+
+[[extra_func]]
+addr = 0x022532ea
+mode = "thumb"
+name = "ovl_7cb2c0_0200b2ea"
+
+[[extra_func]]
+addr = 0x022532fa
+mode = "thumb"
+name = "ovl_7cb2c0_0200b2fa"
+
+[[extra_func]]
+addr = 0x02253300
+mode = "thumb"
+name = "ovl_7cb2c0_0200b300"
+
+[[extra_func]]
+addr = 0x02253320
+mode = "thumb"
+name = "ovl_7cb2c0_0200b320"
+
+[[extra_func]]
 addr = 0x02253364
 mode = "thumb"
 name = "ovl_7cb2c0_0200b364"
@@ -13884,6 +15359,36 @@ mode = "thumb"
 name = "ovl_7cb2c0_0200c7cc"
 
 [[extra_func]]
+addr = 0x02254804
+mode = "thumb"
+name = "ovl_7cb2c0_0200c804"
+
+[[extra_func]]
+addr = 0x0225480a
+mode = "thumb"
+name = "ovl_7cb2c0_0200c80a"
+
+[[extra_func]]
+addr = 0x0225481c
+mode = "thumb"
+name = "ovl_7cb2c0_0200c81c"
+
+[[extra_func]]
+addr = 0x0225482e
+mode = "thumb"
+name = "ovl_7cb2c0_0200c82e"
+
+[[extra_func]]
+addr = 0x02254840
+mode = "thumb"
+name = "ovl_7cb2c0_0200c840"
+
+[[extra_func]]
+addr = 0x02254852
+mode = "thumb"
+name = "ovl_7cb2c0_0200c852"
+
+[[extra_func]]
 addr = 0x0225486c
 mode = "thumb"
 name = "ovl_7cb2c0_0200c86c"
@@ -13907,6 +15412,136 @@ name = "ovl_7cb2c0_0200c8ac"
 addr = 0x022548e8
 mode = "thumb"
 name = "ovl_7cb2c0_0200c8e8"
+
+[[extra_func]]
+addr = 0x0225496c
+mode = "thumb"
+name = "ovl_7cb2c0_0200c96c"
+
+[[extra_func]]
+addr = 0x02254994
+mode = "thumb"
+name = "ovl_7cb2c0_0200c994"
+
+[[extra_func]]
+addr = 0x022549be
+mode = "thumb"
+name = "ovl_7cb2c0_0200c9be"
+
+[[extra_func]]
+addr = 0x022549f0
+mode = "thumb"
+name = "ovl_7cb2c0_0200c9f0"
+
+[[extra_func]]
+addr = 0x02254a20
+mode = "thumb"
+name = "ovl_7cb2c0_0200ca20"
+
+[[extra_func]]
+addr = 0x02254a3c
+mode = "thumb"
+name = "ovl_7cb2c0_0200ca3c"
+
+[[extra_func]]
+addr = 0x02254a4c
+mode = "thumb"
+name = "ovl_7cb2c0_0200ca4c"
+
+[[extra_func]]
+addr = 0x02254a6e
+mode = "thumb"
+name = "ovl_7cb2c0_0200ca6e"
+
+[[extra_func]]
+addr = 0x02254a90
+mode = "thumb"
+name = "ovl_7cb2c0_0200ca90"
+
+[[extra_func]]
+addr = 0x02254ab2
+mode = "thumb"
+name = "ovl_7cb2c0_0200cab2"
+
+[[extra_func]]
+addr = 0x02254ac8
+mode = "thumb"
+name = "ovl_7cb2c0_0200cac8"
+
+[[extra_func]]
+addr = 0x02254b20
+mode = "thumb"
+name = "ovl_7cb2c0_0200cb20"
+
+[[extra_func]]
+addr = 0x02254c62
+mode = "thumb"
+name = "ovl_7cb2c0_0200cc62"
+
+[[extra_func]]
+addr = 0x02254c8a
+mode = "thumb"
+name = "ovl_7cb2c0_0200cc8a"
+
+[[extra_func]]
+addr = 0x02254cc4
+mode = "thumb"
+name = "ovl_7cb2c0_0200ccc4"
+
+[[extra_func]]
+addr = 0x02254cda
+mode = "thumb"
+name = "ovl_7cb2c0_0200ccda"
+
+[[extra_func]]
+addr = 0x02254d50
+mode = "thumb"
+name = "ovl_7cb2c0_0200cd50"
+
+[[extra_func]]
+addr = 0x02254d74
+mode = "thumb"
+name = "ovl_7cb2c0_0200cd74"
+
+[[extra_func]]
+addr = 0x02254d8a
+mode = "thumb"
+name = "ovl_7cb2c0_0200cd8a"
+
+[[extra_func]]
+addr = 0x02254de0
+mode = "thumb"
+name = "ovl_7cb2c0_0200cde0"
+
+[[extra_func]]
+addr = 0x02254e86
+mode = "thumb"
+name = "ovl_7cb2c0_0200ce86"
+
+[[extra_func]]
+addr = 0x02254e9a
+mode = "thumb"
+name = "ovl_7cb2c0_0200ce9a"
+
+[[extra_func]]
+addr = 0x02254ed0
+mode = "thumb"
+name = "ovl_7cb2c0_0200ced0"
+
+[[extra_func]]
+addr = 0x02254eea
+mode = "thumb"
+name = "ovl_7cb2c0_0200ceea"
+
+[[extra_func]]
+addr = 0x02254efe
+mode = "thumb"
+name = "ovl_7cb2c0_0200cefe"
+
+[[extra_func]]
+addr = 0x02254f26
+mode = "thumb"
+name = "ovl_7cb2c0_0200cf26"
 
 [[extra_func]]
 addr = 0x02254fa8
@@ -14168,6 +15803,51 @@ name = "ovl_7ced6c_0200938c"
 addr = 0x022593ac
 mode = "thumb"
 name = "ovl_7ced6c_020093ac"
+
+[[extra_func]]
+addr = 0x02259418
+mode = "thumb"
+name = "ovl_7ced6c_02009418"
+
+[[extra_func]]
+addr = 0x0225941c
+mode = "thumb"
+name = "ovl_7ced6c_0200941c"
+
+[[extra_func]]
+addr = 0x02259420
+mode = "thumb"
+name = "ovl_7ced6c_02009420"
+
+[[extra_func]]
+addr = 0x02259424
+mode = "thumb"
+name = "ovl_7ced6c_02009424"
+
+[[extra_func]]
+addr = 0x02259428
+mode = "thumb"
+name = "ovl_7ced6c_02009428"
+
+[[extra_func]]
+addr = 0x02259432
+mode = "thumb"
+name = "ovl_7ced6c_02009432"
+
+[[extra_func]]
+addr = 0x0225943c
+mode = "thumb"
+name = "ovl_7ced6c_0200943c"
+
+[[extra_func]]
+addr = 0x02259446
+mode = "thumb"
+name = "ovl_7ced6c_02009446"
+
+[[extra_func]]
+addr = 0x02259450
+mode = "thumb"
+name = "ovl_7ced6c_02009450"
 
 [[extra_func]]
 addr = 0x02259494
@@ -15257,6 +16937,41 @@ mode = "thumb"
 name = "ovl_7d30e0_02009fd8"
 
 [[extra_func]]
+addr = 0x0226a028
+mode = "thumb"
+name = "ovl_7d30e0_0200a028"
+
+[[extra_func]]
+addr = 0x0226a08a
+mode = "thumb"
+name = "ovl_7d30e0_0200a08a"
+
+[[extra_func]]
+addr = 0x0226a08e
+mode = "thumb"
+name = "ovl_7d30e0_0200a08e"
+
+[[extra_func]]
+addr = 0x0226a092
+mode = "thumb"
+name = "ovl_7d30e0_0200a092"
+
+[[extra_func]]
+addr = 0x0226a096
+mode = "thumb"
+name = "ovl_7d30e0_0200a096"
+
+[[extra_func]]
+addr = 0x0226a0a0
+mode = "thumb"
+name = "ovl_7d30e0_0200a0a0"
+
+[[extra_func]]
+addr = 0x0226a0a8
+mode = "thumb"
+name = "ovl_7d30e0_0200a0a8"
+
+[[extra_func]]
 addr = 0x0226a0c4
 mode = "thumb"
 name = "ovl_7d30e0_0200a0c4"
@@ -15982,6 +17697,36 @@ mode = "thumb"
 name = "ovl_7d95dc_0200807c"
 
 [[extra_func]]
+addr = 0x022901b4
+mode = "thumb"
+name = "ovl_7d95dc_020081b4"
+
+[[extra_func]]
+addr = 0x022901b8
+mode = "thumb"
+name = "ovl_7d95dc_020081b8"
+
+[[extra_func]]
+addr = 0x022901bc
+mode = "thumb"
+name = "ovl_7d95dc_020081bc"
+
+[[extra_func]]
+addr = 0x022901c0
+mode = "thumb"
+name = "ovl_7d95dc_020081c0"
+
+[[extra_func]]
+addr = 0x022901c4
+mode = "thumb"
+name = "ovl_7d95dc_020081c4"
+
+[[extra_func]]
+addr = 0x022901c8
+mode = "thumb"
+name = "ovl_7d95dc_020081c8"
+
+[[extra_func]]
 addr = 0x02290238
 mode = "thumb"
 name = "ovl_7d95dc_02008238"
@@ -16085,6 +17830,71 @@ name = "ovl_7d95dc_02009a14"
 addr = 0x02291a4c
 mode = "thumb"
 name = "ovl_7d95dc_02009a4c"
+
+[[extra_func]]
+addr = 0x02291b78
+mode = "thumb"
+name = "ovl_7d95dc_02009b78"
+
+[[extra_func]]
+addr = 0x02291b8a
+mode = "thumb"
+name = "ovl_7d95dc_02009b8a"
+
+[[extra_func]]
+addr = 0x02291baa
+mode = "thumb"
+name = "ovl_7d95dc_02009baa"
+
+[[extra_func]]
+addr = 0x02291bb0
+mode = "thumb"
+name = "ovl_7d95dc_02009bb0"
+
+[[extra_func]]
+addr = 0x02291bb6
+mode = "thumb"
+name = "ovl_7d95dc_02009bb6"
+
+[[extra_func]]
+addr = 0x02291bc0
+mode = "thumb"
+name = "ovl_7d95dc_02009bc0"
+
+[[extra_func]]
+addr = 0x02291bc6
+mode = "thumb"
+name = "ovl_7d95dc_02009bc6"
+
+[[extra_func]]
+addr = 0x02291bcc
+mode = "thumb"
+name = "ovl_7d95dc_02009bcc"
+
+[[extra_func]]
+addr = 0x02291be8
+mode = "thumb"
+name = "ovl_7d95dc_02009be8"
+
+[[extra_func]]
+addr = 0x02291c06
+mode = "thumb"
+name = "ovl_7d95dc_02009c06"
+
+[[extra_func]]
+addr = 0x02291c0c
+mode = "thumb"
+name = "ovl_7d95dc_02009c0c"
+
+[[extra_func]]
+addr = 0x02291c12
+mode = "thumb"
+name = "ovl_7d95dc_02009c12"
+
+[[extra_func]]
+addr = 0x02291c2e
+mode = "thumb"
+name = "ovl_7d95dc_02009c2e"
 
 [[extra_func]]
 addr = 0x02291c48
@@ -16296,6 +18106,31 @@ name = "ovl_7db0c8_02008a10"
 addr = 0x02298a3c
 mode = "thumb"
 name = "ovl_7db0c8_02008a3c"
+
+[[extra_func]]
+addr = 0x02298c70
+mode = "thumb"
+name = "ovl_7db0c8_02008c70"
+
+[[extra_func]]
+addr = 0x02298d10
+mode = "thumb"
+name = "ovl_7db0c8_02008d10"
+
+[[extra_func]]
+addr = 0x02298d42
+mode = "thumb"
+name = "ovl_7db0c8_02008d42"
+
+[[extra_func]]
+addr = 0x02298d58
+mode = "thumb"
+name = "ovl_7db0c8_02008d58"
+
+[[extra_func]]
+addr = 0x02298d66
+mode = "thumb"
+name = "ovl_7db0c8_02008d66"
 
 [[extra_func]]
 addr = 0x02298db8
@@ -16577,6 +18412,31 @@ name = "ovl_7ddb88_02008b38"
 addr = 0x022a0bd4
 mode = "thumb"
 name = "ovl_7ddb88_02008bd4"
+
+[[extra_func]]
+addr = 0x022a0fc8
+mode = "thumb"
+name = "ovl_7ddb88_02008fc8"
+
+[[extra_func]]
+addr = 0x022a105c
+mode = "thumb"
+name = "ovl_7ddb88_0200905c"
+
+[[extra_func]]
+addr = 0x022a108e
+mode = "thumb"
+name = "ovl_7ddb88_0200908e"
+
+[[extra_func]]
+addr = 0x022a10a4
+mode = "thumb"
+name = "ovl_7ddb88_020090a4"
+
+[[extra_func]]
+addr = 0x022a10b2
+mode = "thumb"
+name = "ovl_7ddb88_020090b2"
 
 [[extra_func]]
 addr = 0x022a10dc
@@ -16868,6 +18728,31 @@ name = "ovl_7e0928_02008d9c"
 addr = 0x022a8da4
 mode = "thumb"
 name = "ovl_7e0928_02008da4"
+
+[[extra_func]]
+addr = 0x022a9234
+mode = "thumb"
+name = "ovl_7e0928_02009234"
+
+[[extra_func]]
+addr = 0x022a92d6
+mode = "thumb"
+name = "ovl_7e0928_020092d6"
+
+[[extra_func]]
+addr = 0x022a9308
+mode = "thumb"
+name = "ovl_7e0928_02009308"
+
+[[extra_func]]
+addr = 0x022a931e
+mode = "thumb"
+name = "ovl_7e0928_0200931e"
+
+[[extra_func]]
+addr = 0x022a933a
+mode = "thumb"
+name = "ovl_7e0928_0200933a"
 
 [[extra_func]]
 addr = 0x022a937c
@@ -17928,6 +19813,46 @@ mode = "thumb"
 name = "ovl_7e7574_0200c638"
 
 [[extra_func]]
+addr = 0x022c466c
+mode = "thumb"
+name = "ovl_7e7574_0200c66c"
+
+[[extra_func]]
+addr = 0x022c4670
+mode = "thumb"
+name = "ovl_7e7574_0200c670"
+
+[[extra_func]]
+addr = 0x022c4674
+mode = "thumb"
+name = "ovl_7e7574_0200c674"
+
+[[extra_func]]
+addr = 0x022c4678
+mode = "thumb"
+name = "ovl_7e7574_0200c678"
+
+[[extra_func]]
+addr = 0x022c467c
+mode = "thumb"
+name = "ovl_7e7574_0200c67c"
+
+[[extra_func]]
+addr = 0x022c4680
+mode = "thumb"
+name = "ovl_7e7574_0200c680"
+
+[[extra_func]]
+addr = 0x022c4684
+mode = "thumb"
+name = "ovl_7e7574_0200c684"
+
+[[extra_func]]
+addr = 0x022c4694
+mode = "thumb"
+name = "ovl_7e7574_0200c694"
+
+[[extra_func]]
 addr = 0x022c4704
 mode = "thumb"
 name = "ovl_7e7574_0200c704"
@@ -18013,9 +19938,69 @@ mode = "thumb"
 name = "ovl_7e7574_0200cf60"
 
 [[extra_func]]
+addr = 0x022c4fcc
+mode = "thumb"
+name = "ovl_7e7574_0200cfcc"
+
+[[extra_func]]
+addr = 0x022c4ffa
+mode = "thumb"
+name = "ovl_7e7574_0200cffa"
+
+[[extra_func]]
+addr = 0x022c500c
+mode = "thumb"
+name = "ovl_7e7574_0200d00c"
+
+[[extra_func]]
+addr = 0x022c505c
+mode = "thumb"
+name = "ovl_7e7574_0200d05c"
+
+[[extra_func]]
+addr = 0x022c5076
+mode = "thumb"
+name = "ovl_7e7574_0200d076"
+
+[[extra_func]]
 addr = 0x022c50e4
 mode = "thumb"
 name = "ovl_7e7574_0200d0e4"
+
+[[extra_func]]
+addr = 0x022c51ec
+mode = "thumb"
+name = "ovl_7e7574_0200d1ec"
+
+[[extra_func]]
+addr = 0x022c520a
+mode = "thumb"
+name = "ovl_7e7574_0200d20a"
+
+[[extra_func]]
+addr = 0x022c5248
+mode = "thumb"
+name = "ovl_7e7574_0200d248"
+
+[[extra_func]]
+addr = 0x022c527a
+mode = "thumb"
+name = "ovl_7e7574_0200d27a"
+
+[[extra_func]]
+addr = 0x022c5298
+mode = "thumb"
+name = "ovl_7e7574_0200d298"
+
+[[extra_func]]
+addr = 0x022c52ac
+mode = "thumb"
+name = "ovl_7e7574_0200d2ac"
+
+[[extra_func]]
+addr = 0x022c52b8
+mode = "thumb"
+name = "ovl_7e7574_0200d2b8"
 
 [[extra_func]]
 addr = 0x022c5324
@@ -18663,6 +20648,26 @@ mode = "thumb"
 name = "ovl_7ed0a0_02008e20"
 
 [[extra_func]]
+addr = 0x022e8e84
+mode = "thumb"
+name = "ovl_7ed0a0_02008e84"
+
+[[extra_func]]
+addr = 0x022e8e88
+mode = "thumb"
+name = "ovl_7ed0a0_02008e88"
+
+[[extra_func]]
+addr = 0x022e8e8c
+mode = "thumb"
+name = "ovl_7ed0a0_02008e8c"
+
+[[extra_func]]
+addr = 0x022e8ea0
+mode = "thumb"
+name = "ovl_7ed0a0_02008ea0"
+
+[[extra_func]]
 addr = 0x022e8ec8
 mode = "thumb"
 name = "ovl_7ed0a0_02008ec8"
@@ -18942,6 +20947,76 @@ addr = 0x022ea59c
 mode = "thumb"
 name = "ovl_7ed0a0_0200a59c"
 
+[[extra_func]]
+addr = 0x022ea638
+mode = "thumb"
+name = "ovl_7ed0a0_0200a638"
+
+[[extra_func]]
+addr = 0x022ea70e
+mode = "thumb"
+name = "ovl_7ed0a0_0200a70e"
+
+[[extra_func]]
+addr = 0x022ea74e
+mode = "thumb"
+name = "ovl_7ed0a0_0200a74e"
+
+[[extra_func]]
+addr = 0x022ea792
+mode = "thumb"
+name = "ovl_7ed0a0_0200a792"
+
+[[extra_func]]
+addr = 0x022ea7d2
+mode = "thumb"
+name = "ovl_7ed0a0_0200a7d2"
+
+[[extra_func]]
+addr = 0x022ea9a8
+mode = "thumb"
+name = "ovl_7ed0a0_0200a9a8"
+
+[[extra_func]]
+addr = 0x022eaa90
+mode = "thumb"
+name = "ovl_7ed0a0_0200aa90"
+
+[[extra_func]]
+addr = 0x022eaaee
+mode = "thumb"
+name = "ovl_7ed0a0_0200aaee"
+
+[[extra_func]]
+addr = 0x022eabac
+mode = "thumb"
+name = "ovl_7ed0a0_0200abac"
+
+[[extra_func]]
+addr = 0x022eadb2
+mode = "thumb"
+name = "ovl_7ed0a0_0200adb2"
+
+[[extra_func]]
+addr = 0x022eadf6
+mode = "thumb"
+name = "ovl_7ed0a0_0200adf6"
+
+[[extra_func]]
+addr = 0x022eae1a
+mode = "thumb"
+name = "ovl_7ed0a0_0200ae1a"
+
+[[extra_func]]
+addr = 0x022eafc2
+mode = "thumb"
+name = "ovl_7ed0a0_0200afc2"
+
+[[extra_func]]
+addr = 0x022eafda
+mode = "thumb"
+name = "ovl_7ed0a0_0200afda"
+
 [[code_copy]]
 runtime_start = 0x022f0000
 source_start = 0x08ab0000
@@ -19217,6 +21292,36 @@ name = "ovl_7ef4f4_0200a820"
 addr = 0x022f28a0
 mode = "thumb"
 name = "ovl_7ef4f4_0200a8a0"
+
+[[extra_func]]
+addr = 0x022f2abc
+mode = "thumb"
+name = "ovl_7ef4f4_0200aabc"
+
+[[extra_func]]
+addr = 0x022f2ac4
+mode = "thumb"
+name = "ovl_7ef4f4_0200aac4"
+
+[[extra_func]]
+addr = 0x022f2afc
+mode = "thumb"
+name = "ovl_7ef4f4_0200aafc"
+
+[[extra_func]]
+addr = 0x022f2b28
+mode = "thumb"
+name = "ovl_7ef4f4_0200ab28"
+
+[[extra_func]]
+addr = 0x022f2b54
+mode = "thumb"
+name = "ovl_7ef4f4_0200ab54"
+
+[[extra_func]]
+addr = 0x022f2d24
+mode = "thumb"
+name = "ovl_7ef4f4_0200ad24"
 
 [[code_copy]]
 runtime_start = 0x022f8000
@@ -19867,6 +21972,146 @@ mode = "thumb"
 name = "ovl_7f2f14_0200b068"
 
 [[extra_func]]
+addr = 0x0230b1a0
+mode = "thumb"
+name = "ovl_7f2f14_0200b1a0"
+
+[[extra_func]]
+addr = 0x0230b1aa
+mode = "thumb"
+name = "ovl_7f2f14_0200b1aa"
+
+[[extra_func]]
+addr = 0x0230b1b2
+mode = "thumb"
+name = "ovl_7f2f14_0200b1b2"
+
+[[extra_func]]
+addr = 0x0230b1bc
+mode = "thumb"
+name = "ovl_7f2f14_0200b1bc"
+
+[[extra_func]]
+addr = 0x0230b342
+mode = "thumb"
+name = "ovl_7f2f14_0200b342"
+
+[[extra_func]]
+addr = 0x0230b348
+mode = "thumb"
+name = "ovl_7f2f14_0200b348"
+
+[[extra_func]]
+addr = 0x0230b376
+mode = "thumb"
+name = "ovl_7f2f14_0200b376"
+
+[[extra_func]]
+addr = 0x0230b420
+mode = "thumb"
+name = "ovl_7f2f14_0200b420"
+
+[[extra_func]]
+addr = 0x0230b42a
+mode = "thumb"
+name = "ovl_7f2f14_0200b42a"
+
+[[extra_func]]
+addr = 0x0230b432
+mode = "thumb"
+name = "ovl_7f2f14_0200b432"
+
+[[extra_func]]
+addr = 0x0230b48c
+mode = "thumb"
+name = "ovl_7f2f14_0200b48c"
+
+[[extra_func]]
+addr = 0x0230b4dc
+mode = "thumb"
+name = "ovl_7f2f14_0200b4dc"
+
+[[extra_func]]
+addr = 0x0230b524
+mode = "thumb"
+name = "ovl_7f2f14_0200b524"
+
+[[extra_func]]
+addr = 0x0230b604
+mode = "thumb"
+name = "ovl_7f2f14_0200b604"
+
+[[extra_func]]
+addr = 0x0230b60a
+mode = "thumb"
+name = "ovl_7f2f14_0200b60a"
+
+[[extra_func]]
+addr = 0x0230b614
+mode = "thumb"
+name = "ovl_7f2f14_0200b614"
+
+[[extra_func]]
+addr = 0x0230b6ee
+mode = "thumb"
+name = "ovl_7f2f14_0200b6ee"
+
+[[extra_func]]
+addr = 0x0230b706
+mode = "thumb"
+name = "ovl_7f2f14_0200b706"
+
+[[extra_func]]
+addr = 0x0230b824
+mode = "thumb"
+name = "ovl_7f2f14_0200b824"
+
+[[extra_func]]
+addr = 0x0230b864
+mode = "thumb"
+name = "ovl_7f2f14_0200b864"
+
+[[extra_func]]
+addr = 0x0230b910
+mode = "thumb"
+name = "ovl_7f2f14_0200b910"
+
+[[extra_func]]
+addr = 0x0230b916
+mode = "thumb"
+name = "ovl_7f2f14_0200b916"
+
+[[extra_func]]
+addr = 0x0230baec
+mode = "thumb"
+name = "ovl_7f2f14_0200baec"
+
+[[extra_func]]
+addr = 0x0230bc86
+mode = "thumb"
+name = "ovl_7f2f14_0200bc86"
+
+[[extra_func]]
+addr = 0x0230bc8e
+mode = "thumb"
+name = "ovl_7f2f14_0200bc8e"
+
+[[extra_func]]
+addr = 0x0230bca6
+mode = "thumb"
+name = "ovl_7f2f14_0200bca6"
+
+[[extra_func]]
+addr = 0x0230be34
+mode = "thumb"
+name = "ovl_7f2f14_0200be34"
+
+[[extra_func]]
+addr = 0x0230bfa6
+mode = "thumb"
+name = "ovl_7f2f14_0200bfa6"
+
+[[extra_func]]
 addr = 0x0230bfe4
 mode = "thumb"
 name = "ovl_7f2f14_0200bfe4"
@@ -20198,6 +22443,56 @@ mode = "thumb"
 name = "ovl_7f6e64_0200d6a0"
 
 [[extra_func]]
+addr = 0x02315788
+mode = "thumb"
+name = "ovl_7f6e64_0200d788"
+
+[[extra_func]]
+addr = 0x023157a2
+mode = "thumb"
+name = "ovl_7f6e64_0200d7a2"
+
+[[extra_func]]
+addr = 0x023157b4
+mode = "thumb"
+name = "ovl_7f6e64_0200d7b4"
+
+[[extra_func]]
+addr = 0x023157c6
+mode = "thumb"
+name = "ovl_7f6e64_0200d7c6"
+
+[[extra_func]]
+addr = 0x023157ee
+mode = "thumb"
+name = "ovl_7f6e64_0200d7ee"
+
+[[extra_func]]
+addr = 0x0231584e
+mode = "thumb"
+name = "ovl_7f6e64_0200d84e"
+
+[[extra_func]]
+addr = 0x02315896
+mode = "thumb"
+name = "ovl_7f6e64_0200d896"
+
+[[extra_func]]
+addr = 0x0231589a
+mode = "thumb"
+name = "ovl_7f6e64_0200d89a"
+
+[[extra_func]]
+addr = 0x023158d0
+mode = "thumb"
+name = "ovl_7f6e64_0200d8d0"
+
+[[extra_func]]
+addr = 0x023158dc
+mode = "thumb"
+name = "ovl_7f6e64_0200d8dc"
+
+[[extra_func]]
 addr = 0x023159f0
 mode = "thumb"
 name = "ovl_7f6e64_0200d9f0"
@@ -20309,6 +22604,16 @@ mode = "thumb"
 name = "ovl_7fa4ec_02008194"
 
 [[extra_func]]
+addr = 0x023181c4
+mode = "thumb"
+name = "ovl_7fa4ec_020081c4"
+
+[[extra_func]]
+addr = 0x023181fc
+mode = "thumb"
+name = "ovl_7fa4ec_020081fc"
+
+[[extra_func]]
 addr = 0x023183c0
 mode = "thumb"
 name = "ovl_7fa4ec_020083c0"
@@ -20352,6 +22657,16 @@ name = "ovl_7fa4ec_02008f30"
 addr = 0x02318f80
 mode = "thumb"
 name = "ovl_7fa4ec_02008f80"
+
+[[extra_func]]
+addr = 0x02318ff8
+mode = "thumb"
+name = "ovl_7fa4ec_02008ff8"
+
+[[extra_func]]
+addr = 0x0231906c
+mode = "thumb"
+name = "ovl_7fa4ec_0200906c"
 
 [[extra_func]]
 addr = 0x023190d4
@@ -22055,6 +24370,14 @@ addr = 0x0800447c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080044a0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080044b8
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080044d0
 mode = "thumb"
 
@@ -22167,6 +24490,70 @@ addr = 0x08004ab0
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08004afc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b08
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b18
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b20
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b2c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b38
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b40
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b4c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b58
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b64
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b6c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b78
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b84
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b8c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004b98
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004ba4
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08004bd4
 mode = "thumb"
 
@@ -22191,11 +24578,227 @@ addr = 0x08004d2c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08004d7c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004d88
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004d98
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004da0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004dac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004db8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004dc0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004dcc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004dd8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004de4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004dec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004df8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004e04
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004e0c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004e18
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004e24
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08004e54
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08004ea8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004eb0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004ebc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004ec4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004ed0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004ee0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004ee8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004ef4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f00
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f0c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f14
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f20
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f2c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f38
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f40
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f50
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f58
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f64
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f70
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f7c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f84
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f90
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004f9c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004fa8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08004fb0
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08004fe4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08005064
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08005070
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800507c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800508c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080050b0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080050bc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080050c8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080050d4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080050e0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080050ec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08005118
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08005124
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08005130
 mode = "thumb"
 
 [[extra_func]]
@@ -22216,6 +24819,14 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x08005268
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080052ac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080052c4
 mode = "thumb"
 
 [[extra_func]]
@@ -22567,6 +25178,82 @@ addr = 0x0800aa0c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0800aa94
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ab0c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ab1c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ab20
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ab2a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ab32
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ab36
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ab46
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ab5a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ace0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ace6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800acec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800acf2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800acf6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800acfa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ad04
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ad0e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ad1a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ad6c
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0800b074
 mode = "thumb"
 
@@ -22576,6 +25263,26 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x0800b388
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800b408
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800b44c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800b458
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800b47c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800b494
 mode = "thumb"
 
 [[extra_func]]
@@ -22783,6 +25490,14 @@ addr = 0x0800c62c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0800c77c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800c788
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0800c87c
 mode = "thumb"
 
@@ -22815,6 +25530,130 @@ addr = 0x0800cacc
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0800cc24
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cc30
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cc3c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cc60
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cc6c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cc78
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cc94
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cca0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ccac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ccd4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cce0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ccec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cd5c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cd68
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cdb4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cdc4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cdd8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cde4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ce00
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ce0c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ce20
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ce2c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ce54
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800ce60
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cee4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cef0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cefc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cf24
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cf30
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cf3c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800cf74
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0800d130
 mode = "thumb"
 
@@ -22823,11 +25662,91 @@ addr = 0x0800d14c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0800d1c8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d1d4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d1e0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d220
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d258
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d268
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d278
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0800d304
 mode = "thumb"
 
 [[extra_func]]
 addr = 0x0800d340
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d3d8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d3e4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d414
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d424
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d434
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d440
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d464
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d470
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d48c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d498
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d4c8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d4d4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800d50c
 mode = "thumb"
 
 [[extra_func]]
@@ -22935,6 +25854,22 @@ addr = 0x0800daf0
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0800dc00
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800dc0c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800dc58
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800dc6c
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0800dcdc
 mode = "thumb"
 
@@ -22943,7 +25878,19 @@ addr = 0x0800dd70
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0800ddd4
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0800df04
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800dfac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800e174
 mode = "thumb"
 
 [[extra_func]]
@@ -23131,7 +26078,23 @@ addr = 0x0800ebec
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0800f1bc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800f1c8
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0800f2f8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800f670
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800f67c
 mode = "thumb"
 
 [[extra_func]]
@@ -23163,6 +26126,14 @@ addr = 0x0800fb38
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0800fca0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0800fcb0
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0800fe9c
 mode = "thumb"
 
@@ -23179,7 +26150,39 @@ addr = 0x08010000
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080100b0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080100bc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080100e8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080100f4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801011c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08010128
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08010230
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080102c8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080102d8
 mode = "thumb"
 
 [[extra_func]]
@@ -23236,6 +26239,22 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080111b4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801122c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08011238
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08011258
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08011264
 mode = "thumb"
 
 [[extra_func]]
@@ -23447,6 +26466,30 @@ addr = 0x080123f4
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08012430
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08012484
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08012498
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080124ac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080124b8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080124d4
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08012518
 mode = "thumb"
 
@@ -23623,6 +26666,58 @@ addr = 0x080168f4
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08016a14
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016a80
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016c2c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016c58
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016c62
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016c7c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016c90
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016cd4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016cfc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016d18
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016d30
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016d58
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08016d64
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08016f2c
 mode = "thumb"
 
@@ -23707,11 +26802,59 @@ addr = 0x08017aa4
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08017b74
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017b78
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017b7c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017b84
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017b88
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017b8e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017b96
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017be6
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08017c1c
 mode = "thumb"
 
 [[extra_func]]
 addr = 0x08017c8c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017d74
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017d7a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017d7c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08017da4
 mode = "thumb"
 
 [[extra_func]]
@@ -23747,7 +26890,59 @@ addr = 0x08018850
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0801888a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08018948
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08018978
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801897e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08018986
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080189a2
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08018a50
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08018aa4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08018b60
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08018b92
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08018bac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08018bc6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08018bce
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08018bde
 mode = "thumb"
 
 [[extra_func]]
@@ -23768,6 +26963,50 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080191cc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801927c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08019310
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08019380
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080193fc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801947c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080194e0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080194f6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801950c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08019548
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080195da
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080195e0
 mode = "thumb"
 
 [[extra_func]]
@@ -24023,7 +27262,55 @@ addr = 0x0801bc34
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0801bc74
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bc84
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bc9a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bcb6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bcc6
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0801bcd4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bd30
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bd42
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bd4e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bd5a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bd6c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bd78
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801bd84
 mode = "thumb"
 
 [[extra_func]]
@@ -24080,6 +27367,26 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x0801c244
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801c27c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801c290
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801c29e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801c2a8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801c2b6
 mode = "thumb"
 
 [[extra_func]]
@@ -24175,7 +27482,31 @@ addr = 0x0801cbd4
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0801cbe8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801cbfc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801cc0c
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0801cc50
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801cc64
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801cc74
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801cc84
 mode = "thumb"
 
 [[extra_func]]
@@ -24251,6 +27582,30 @@ addr = 0x0801de5c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0801df80
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801df98
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801dfaa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801dfb0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801dfb2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e036
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0801e260
 mode = "thumb"
 
@@ -24268,6 +27623,62 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x0801e41c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e4d0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e4d4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e530
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e534
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e560
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e564
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e566
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e614
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e618
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e67c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e680
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e6b0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e6b4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0801e6b6
 mode = "thumb"
 
 [[extra_func]]
@@ -24683,6 +28094,54 @@ addr = 0x08023178
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08023378
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08023390
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0802339c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08023c1c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08023c24
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08023c28
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08023c2e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08023c32
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08023c38
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08023c3c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08023c40
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08023c4e
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08023e70
 mode = "thumb"
 
@@ -24711,6 +28170,34 @@ addr = 0x08026080
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08026698
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080266c8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0802671e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08026780
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080267b4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080267f8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0802691c
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08026e80
 mode = "thumb"
 
@@ -24732,6 +28219,34 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x08027114
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080275fc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08027670
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080278e4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08027b5c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08027d6a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08027f7e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08027f82
 mode = "thumb"
 
 [[extra_func]]
@@ -24892,6 +28407,138 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x08077428
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0807762c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08077636
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08077640
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0807764a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08077654
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0807765e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08077668
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08077672
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0807767c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08077686
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08077690
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0807769a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080776a4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080776ae
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080776b8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080776c4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080776d2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080776f4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080776fc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0807786c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0807787e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08077890
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080778a2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080778b4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080778c6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080778d8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080778ea
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080779dc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080779e0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080779ea
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080779f2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08077a20
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08077a28
 mode = "thumb"
 
 [[extra_func]]
@@ -25259,6 +28906,66 @@ addr = 0x08079d7c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08079e58
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e5c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e60
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e64
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e68
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e6c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e70
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e74
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e78
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e7c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e80
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e84
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e88
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e8c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08079e90
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08079e9c
 mode = "thumb"
 
@@ -25375,6 +29082,10 @@ addr = 0x0808ae74
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0808af84
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0808b02c
 mode = "thumb"
 
@@ -25415,6 +29126,26 @@ addr = 0x0808b2b0
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0808b2dc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808b2e0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808b2e4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808b2e8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808b2ec
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0808b320
 mode = "thumb"
 
@@ -25428,6 +29159,10 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x0808b3ec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808b5e0
 mode = "thumb"
 
 [[extra_func]]
@@ -25492,6 +29227,10 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x0808bec0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808c078
 mode = "thumb"
 
 [[extra_func]]
@@ -25719,6 +29458,46 @@ addr = 0x0808f52c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0808f770
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808f818
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808f8e4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808f958
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808f9ea
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808fa52
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808fb3c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808fc32
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808fd0e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808fe10
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0808fe38
 mode = "thumb"
 
@@ -25735,7 +29514,47 @@ addr = 0x0808fefc
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0808ff38
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808ff4c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0808ffa2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809003c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080900c0
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080901c0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080901f4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08090202
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08090214
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08090278
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080902e8
 mode = "thumb"
 
 [[extra_func]]
@@ -25776,6 +29595,46 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x08090a5c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08090b38
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08090b86
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08090c22
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08090cb4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08090d4e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08090dd0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08090e64
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08091064
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08091078
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809108c
 mode = "thumb"
 
 [[extra_func]]
@@ -26263,6 +30122,10 @@ addr = 0x080935d4
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0809364c
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080936a0
 mode = "thumb"
 
@@ -26299,11 +30162,43 @@ addr = 0x08093a6c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08093a9c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08093aa0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08093aa4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08093aa8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08093aac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08093ab0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08093ac4
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08093af8
 mode = "thumb"
 
 [[extra_func]]
 addr = 0x08093c00
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08093dcc
 mode = "thumb"
 
 [[extra_func]]
@@ -26351,6 +30246,14 @@ addr = 0x08094544
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08094604
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080946bc
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08094730
 mode = "thumb"
 
@@ -26364,6 +30267,22 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080949a8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08094a14
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08094a62
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08094a86
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08094aa2
 mode = "thumb"
 
 [[extra_func]]
@@ -26507,7 +30426,135 @@ addr = 0x08096810
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08096878
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809687e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096884
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809688a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096890
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096896
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809689c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080968a2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080968a8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080968ae
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080968b4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809690c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096928
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809692e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096934
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809693a
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08096960
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080969cc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a02
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a0a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a12
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a1a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a22
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a2a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a32
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a3a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a64
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a6c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a74
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a7c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a82
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a88
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08096a8e
 mode = "thumb"
 
 [[extra_func]]
@@ -26631,7 +30678,15 @@ addr = 0x080979a4
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080979e4
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08097a10
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08097a40
 mode = "thumb"
 
 [[extra_func]]
@@ -26680,6 +30735,10 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080982dc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x08098330
 mode = "thumb"
 
 [[extra_func]]
@@ -26759,11 +30818,19 @@ addr = 0x080992f0
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x08099310
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x08099340
 mode = "thumb"
 
 [[extra_func]]
 addr = 0x080993b0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080993dc
 mode = "thumb"
 
 [[extra_func]]
@@ -26843,7 +30910,23 @@ addr = 0x0809a738
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0809a764
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809a774
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0809a7f4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809a81c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809a82c
 mode = "thumb"
 
 [[extra_func]]
@@ -26947,7 +31030,31 @@ addr = 0x0809b86c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x0809b898
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809b8a4
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x0809b8f4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809b960
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809b96c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809ba04
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x0809ba18
 mode = "thumb"
 
 [[extra_func]]
@@ -27020,6 +31127,30 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080a112c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a12c8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a130c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a132c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a13ac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a140a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a1490
 mode = "thumb"
 
 [[extra_func]]
@@ -27179,6 +31310,58 @@ addr = 0x080a2680
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080a26f0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a2750
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a27b2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a28d8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a29a2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a2a30
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a2b8e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a2dcc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a308e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a3162
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a31fc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a323c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a3252
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080a32b8
 mode = "thumb"
 
@@ -27267,6 +31450,18 @@ addr = 0x080a3ef0
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080a3f6c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a3ff4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a4000
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080a40ac
 mode = "thumb"
 
@@ -27280,6 +31475,22 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080a414c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a4398
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a43a0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a43a8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a43b0
 mode = "thumb"
 
 [[extra_func]]
@@ -27308,6 +31519,26 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080a4924
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a4a94
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a4aaa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a4b06
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a4b7a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a4b94
 mode = "thumb"
 
 [[extra_func]]
@@ -27388,6 +31619,26 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080a5cc0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a5d04
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a5d34
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a5dfa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a5e22
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a5e92
 mode = "thumb"
 
 [[extra_func]]
@@ -27639,6 +31890,26 @@ addr = 0x080a9dc4
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080a9df4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a9df8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a9dfc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a9e00
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080a9e04
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080a9e34
 mode = "thumb"
 
@@ -27659,11 +31930,95 @@ addr = 0x080a9f10
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080a9fcc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa066
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa0b4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa0c4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa0d4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa0e4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa0f2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa10a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa122
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa178
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa270
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa2ce
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa314
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa33e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa358
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa38a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa3b0
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080aa448
 mode = "thumb"
 
 [[extra_func]]
 addr = 0x080aa460
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa514
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa51c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa524
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa52a
 mode = "thumb"
 
 [[extra_func]]
@@ -27684,6 +32039,70 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080aa768
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa7e8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa7fa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa83c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa86a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa880
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa8b0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa9be
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aa9da
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aaaa4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aaac0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aaaec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aab08
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aabc0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aabec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aac06
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080aac56
 mode = "thumb"
 
 [[extra_func]]
@@ -27724,6 +32143,58 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080ab5e4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080abda0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080abdcc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080abe82
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080abede
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080abefc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080abf1c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080abf78
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080abf9a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080abff8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ac160
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ac17e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ac19c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ac1b8
 mode = "thumb"
 
 [[extra_func]]
@@ -27780,6 +32251,26 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080ad6d4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080adcc4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080adce6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080add72
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ade06
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ae0a8
 mode = "thumb"
 
 [[extra_func]]
@@ -28239,7 +32730,219 @@ addr = 0x080b6eb4
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080b6f08
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b6f0c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b6f10
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b6f14
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b6f18
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b6f1e
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080b6f44
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b6fe0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b6fe4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b6fe8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b6fec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b6ff0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b724c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7250
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7254
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7258
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b725c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7262
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7266
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b726a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7270
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7274
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b727a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7280
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7286
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b728c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7292
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7298
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b729e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72a4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72aa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72ae
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72b2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72b6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72bc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72c2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72c6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72ca
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72d0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72d4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72d8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72dc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72e0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72e4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72e8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72ec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72f0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72f6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b72fa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7300
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7304
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b730a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b734c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7350
 mode = "thumb"
 
 [[extra_func]]
@@ -28291,6 +32994,18 @@ addr = 0x080b7b6c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080b7c68
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7ca4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7cd8
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080b7dd0
 mode = "thumb"
 
@@ -28320,6 +33035,10 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080b7f20
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b7f5c
 mode = "thumb"
 
 [[extra_func]]
@@ -28355,6 +33074,10 @@ addr = 0x080b81c8
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080b8200
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080b8228
 mode = "thumb"
 
@@ -28383,7 +33106,23 @@ addr = 0x080b845c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080b8490
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b84a4
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080b84c0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b84f0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b8518
 mode = "thumb"
 
 [[extra_func]]
@@ -28507,6 +33246,42 @@ addr = 0x080b9b30
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080b9c28
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b9c34
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b9c40
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b9c4c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b9c58
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b9c5e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b9c6a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b9c76
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080b9c84
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080b9d34
 mode = "thumb"
 
@@ -28563,6 +33338,106 @@ addr = 0x080bae40
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080bb088
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb0ac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb0c2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb0dc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb0fa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb114
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb132
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb142
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb146
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb198
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb1ac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb222
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb28a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb290
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb29c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb2ac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb2b2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb2ba
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb2c8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb304
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb358
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb35e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb364
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb376
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb386
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080bb588
 mode = "thumb"
 
@@ -28591,6 +33466,62 @@ addr = 0x080bb938
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080bb99c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb9aa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb9b6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb9c4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb9d2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb9de
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb9f0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bb9fa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bba0c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bba12
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bba22
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bba42
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bba62
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bba70
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080bbabc
 mode = "thumb"
 
@@ -28603,6 +33534,246 @@ addr = 0x080bbb0c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080bbf00
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc084
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc150
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc20c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc2ba
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc364
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc36a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc370
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc376
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc37a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc49a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc51e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc666
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc7bc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc884
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc926
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bc9dc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bca2a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bca5c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bca8e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcad8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcb22
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcb68
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcbb2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcbfc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcc42
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcc8c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bccd6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bccf4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcd16
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcd38
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcd8c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcdde
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bce30
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bce84
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bced8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcef4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcf10
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcf20
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcf32
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcf42
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcf50
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcf5c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcf7e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcfa4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcfe0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bcff4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd006
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd068
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd128
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd180
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd1fa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd20a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd23e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd24e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd274
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd282
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd29c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd2b6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd2c0
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080bd3c8
 mode = "thumb"
 
@@ -28612,6 +33783,34 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080bd424
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd4bc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd4c4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd4cc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd4da
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd504
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd530
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd534
 mode = "thumb"
 
 [[extra_func]]
@@ -28632,6 +33831,66 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080bd898
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd99c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd9a8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd9b6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd9c4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd9d2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd9de
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd9f0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bd9fa
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bda16
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bda30
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bda36
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bda42
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bda82
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bdb02
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bdb10
 mode = "thumb"
 
 [[extra_func]]
@@ -28656,6 +33915,86 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080be378
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080be700
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080be76c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080be7d0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080be888
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080be96e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080be984
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080beb08
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bec5c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080becea
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bee00
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bee88
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bee90
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bee98
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080beea0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080beea8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bf074
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bf078
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bf07c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bf080
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080bf084
 mode = "thumb"
 
 [[extra_func]]
@@ -28791,6 +34130,22 @@ addr = 0x080c0a24
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080c0ae4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c0aec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c0af8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c0b00
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080c0be4
 mode = "thumb"
 
@@ -28851,11 +34206,51 @@ addr = 0x080c11ec
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080c128c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c1294
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c12e0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c12f0
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080c1438
 mode = "thumb"
 
 [[extra_func]]
 addr = 0x080c1470
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c14cc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c14dc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c1560
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c1570
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c1580
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c1590
 mode = "thumb"
 
 [[extra_func]]
@@ -29015,6 +34410,26 @@ addr = 0x080c9ca8
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080c9d54
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c9d58
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c9d5c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c9d60
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080c9d84
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080ca1e4
 mode = "thumb"
 
@@ -29079,6 +34494,30 @@ addr = 0x080ca60c
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080ca6f4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ca6f8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ca6fc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ca700
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ca704
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ca708
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080cb1a4
 mode = "thumb"
 
@@ -29107,6 +34546,26 @@ addr = 0x080ccaec
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080ccb40
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ccb44
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ccb68
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ccb6c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080ccb70
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080ccbdc
 mode = "thumb"
 
@@ -29132,6 +34591,26 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080cd260
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080cd298
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080cd2a8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080cd2ca
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080cd2f0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080cd304
 mode = "thumb"
 
 [[extra_func]]
@@ -29419,6 +34898,54 @@ addr = 0x080d6578
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080d65dc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d65e4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d65ec
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d65f4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d65fc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d6604
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d660c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d6614
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d661c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d6624
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d662c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080d6634
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080d6660
 mode = "thumb"
 
@@ -29619,6 +35146,26 @@ addr = 0x080dbc30
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080dbd54
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080dbd58
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080dbd84
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080dbd88
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080dbd8c
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080dc1ec
 mode = "thumb"
 
@@ -29632,6 +35179,26 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080dc968
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080dcdc0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080dcddc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080dcdf4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080dce26
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080dce74
 mode = "thumb"
 
 [[extra_func]]
@@ -29660,6 +35227,26 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080de2f8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080de4c4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080de4d8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080de4de
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080de4f2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080de506
 mode = "thumb"
 
 [[extra_func]]
@@ -29783,6 +35370,14 @@ addr = 0x080e15e8
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080e19fc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e1a14
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080e2538
 mode = "thumb"
 
@@ -29847,6 +35442,14 @@ addr = 0x080e3994
 mode = "thumb"
 
 [[extra_func]]
+addr = 0x080e39dc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e39f0
+mode = "thumb"
+
+[[extra_func]]
 addr = 0x080e3a14
 mode = "thumb"
 
@@ -29868,6 +35471,86 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080e47b8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e4ab8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e4abc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e4ac0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e4ac4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e4ad2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e4ade
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e547c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e5484
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e548c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e5494
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e549c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e54a4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e54ac
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e54b4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e54bc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e54c4
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e5504
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e550c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e5514
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080e551a
 mode = "thumb"
 
 [[extra_func]]
@@ -30068,6 +35751,46 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080f3078
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080f3154
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080f31a2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080f323e
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080f32bc
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080f3356
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080f33d8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080f346c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080f366c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080f3680
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080f3694
 mode = "thumb"
 
 [[extra_func]]
@@ -30576,6 +36299,78 @@ mode = "thumb"
 
 [[extra_func]]
 addr = 0x080fb518
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb594
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb598
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5a0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5a8
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5b2
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5c0
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5ce
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5d6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5de
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5e6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5ee
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5f6
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb5fe
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb60c
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb61a
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb628
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb636
+mode = "thumb"
+
+[[extra_func]]
+addr = 0x080fb644
 mode = "thumb"
 
 [[extra_func]]

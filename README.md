@@ -7,11 +7,10 @@ with [gbarecomp], not emulated.
 > **Alpha: experimental and unfinished.** There is no release yet, and the game
 > has not been played through.
 >
-> - It boots and plays its opening. Nothing past that has been properly tested.
-> - It can crash: an automated button-mashing run currently aborts early on.
->   Expect to lose progress.
-> - Some code paths (mostly switch statements) still run through the built-in
->   interpreter.
+> - It boots and plays its opening, up to walking around the first village.
+>   Nothing past that has been properly tested.
+> - Expect crashes and bugs, and do not rely on your saves.
+> - Code the recompiler has not found yet runs through the built-in interpreter.
 >
 > Bug reports are welcome: say what you were doing and attach
 > `recomp_coverage_AGSE.json`, never your ROM, BIOS or a build of the game.
@@ -187,7 +186,9 @@ them ahead of time:
 - `overlays.toml` declares each overlay, and each routine the game copies into
   its IWRAM heap, at its own unused RAM address. gbarecomp matches native RAM
   code by content at run time, so the overlay actually loaded selects its own
-  code. It is generated:
+  code. It also seeds, in the cartridge and the overlays, two idioms the
+  recompiler does not follow: inline calls through `r12` and switch tables. It
+  is generated:
 
   ```sh
   scripts/regen.sh   # also writes build-tools/golden_sun_extended.gba and overlays.tsv
