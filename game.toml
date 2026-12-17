@@ -15,10 +15,10 @@ name = "Golden Sun"
 short_name = "golden_sun"
 
 [program]
-name = "Golden Sun (USA, Europe), map-code overlays appended"
+name = "Golden Sun (USA, Europe), RAM code appended"
 id = "AGSE"
 load_address = 0x08000000
-size = 0x00B00000
+size = 0x00B06000
 entry_pc = 0x08000000
 speculative_literal_harvest = true
 aot_scan_start = 0x08000000
@@ -26,8 +26,8 @@ aot_scan_end = 0x08800000
 static_resume_all = true
 
 [identity]
-sha1 = "3e3e47fd771aafb3aa8f3bc6b9105770fa7894db"
-md5 = "8b0fc7a6adac0683b7a6985242a91d40"
+sha1 = "d51dac8289ff3187c08bc7861331b331a60b9d18"
+md5 = "2122640371f326ef25daea4c32df5cba"
 
 [recompiler]
 entry_point = "0x08000000"

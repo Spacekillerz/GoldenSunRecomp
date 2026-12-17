@@ -15,6 +15,13 @@ constexpr std::size_t kRomSize = 0x800000;
 constexpr std::size_t kSlotSize = 0x8000;
 constexpr uint32_t kRunBase = 0x02008000;
 
+// The sound mixer in the IWRAM library rewrites its inner loop with one of
+// three instruction sets; each patched library follows the overlay slots.
+constexpr std::size_t kRamLibSource = 0x770;
+constexpr std::size_t kRamLibSize = 0x1400;
+constexpr std::size_t kMixerVariants = 3;
+constexpr std::size_t kMixerSlotSize = 0x2000;
+
 // ROM offsets of the 96 compressed overlays, in slot order.
 const std::vector<uint32_t>& overlay_offsets();
 
@@ -24,8 +31,9 @@ const std::vector<uint32_t>& overlay_offsets();
 bool extract(const std::vector<uint8_t>& rom, uint32_t offset,
              std::vector<uint8_t>& code, std::string& error);
 
-// ROM followed by one zero-padded kSlotSize slot per overlay. `sizes`, when
-// given, receives each overlay's unpacked length in slot order.
+// ROM, then one zero-padded kSlotSize slot per overlay, then one
+// kMixerSlotSize slot per patched IWRAM library. `sizes`, when given,
+// receives each overlay's unpacked length in slot order.
 bool build_extended_image(const std::vector<uint8_t>& rom,
                           std::vector<uint8_t>& image, std::string& error,
                           std::vector<std::size_t>* sizes = nullptr);

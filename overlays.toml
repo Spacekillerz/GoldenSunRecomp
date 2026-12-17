@@ -20978,6 +20978,166 @@ addr = 0x02340000
 mode = "arm"
 name = "ram_DecompressLZ1"
 
+[[extra_func]]
+addr = 0x02340104
+mode = "arm"
+name = "ram_DecompressLZ1_104"
+
+[[extra_func]]
+addr = 0x0234010c
+mode = "arm"
+name = "ram_DecompressLZ1_10c"
+
+[[extra_func]]
+addr = 0x02340114
+mode = "arm"
+name = "ram_DecompressLZ1_114"
+
+[[extra_func]]
+addr = 0x0234011c
+mode = "arm"
+name = "ram_DecompressLZ1_11c"
+
+[[extra_func]]
+addr = 0x02340124
+mode = "arm"
+name = "ram_DecompressLZ1_124"
+
+[[extra_func]]
+addr = 0x0234012c
+mode = "arm"
+name = "ram_DecompressLZ1_12c"
+
+[[extra_func]]
+addr = 0x02340134
+mode = "arm"
+name = "ram_DecompressLZ1_134"
+
+[[extra_func]]
+addr = 0x0234013c
+mode = "arm"
+name = "ram_DecompressLZ1_13c"
+
+[[extra_func]]
+addr = 0x02340144
+mode = "arm"
+name = "ram_DecompressLZ1_144"
+
+[[extra_func]]
+addr = 0x0234014c
+mode = "arm"
+name = "ram_DecompressLZ1_14c"
+
+[[extra_func]]
+addr = 0x02340154
+mode = "arm"
+name = "ram_DecompressLZ1_154"
+
+[[extra_func]]
+addr = 0x0234015c
+mode = "arm"
+name = "ram_DecompressLZ1_15c"
+
+[[extra_func]]
+addr = 0x02340164
+mode = "arm"
+name = "ram_DecompressLZ1_164"
+
+[[extra_func]]
+addr = 0x0234016c
+mode = "arm"
+name = "ram_DecompressLZ1_16c"
+
+[[extra_func]]
+addr = 0x02340174
+mode = "arm"
+name = "ram_DecompressLZ1_174"
+
+[[extra_func]]
+addr = 0x0234017c
+mode = "arm"
+name = "ram_DecompressLZ1_17c"
+
+[[extra_func]]
+addr = 0x023401b4
+mode = "arm"
+name = "ram_DecompressLZ1_1b4"
+
+[[extra_func]]
+addr = 0x023401bc
+mode = "arm"
+name = "ram_DecompressLZ1_1bc"
+
+[[extra_func]]
+addr = 0x023401c4
+mode = "arm"
+name = "ram_DecompressLZ1_1c4"
+
+[[extra_func]]
+addr = 0x023401cc
+mode = "arm"
+name = "ram_DecompressLZ1_1cc"
+
+[[extra_func]]
+addr = 0x023401d4
+mode = "arm"
+name = "ram_DecompressLZ1_1d4"
+
+[[extra_func]]
+addr = 0x023401dc
+mode = "arm"
+name = "ram_DecompressLZ1_1dc"
+
+[[extra_func]]
+addr = 0x023401e4
+mode = "arm"
+name = "ram_DecompressLZ1_1e4"
+
+[[extra_func]]
+addr = 0x023401ec
+mode = "arm"
+name = "ram_DecompressLZ1_1ec"
+
+[[extra_func]]
+addr = 0x023401f4
+mode = "arm"
+name = "ram_DecompressLZ1_1f4"
+
+[[extra_func]]
+addr = 0x023401fc
+mode = "arm"
+name = "ram_DecompressLZ1_1fc"
+
+[[extra_func]]
+addr = 0x02340204
+mode = "arm"
+name = "ram_DecompressLZ1_204"
+
+[[extra_func]]
+addr = 0x0234020c
+mode = "arm"
+name = "ram_DecompressLZ1_20c"
+
+[[extra_func]]
+addr = 0x02340214
+mode = "arm"
+name = "ram_DecompressLZ1_214"
+
+[[extra_func]]
+addr = 0x0234021c
+mode = "arm"
+name = "ram_DecompressLZ1_21c"
+
+[[extra_func]]
+addr = 0x02340224
+mode = "arm"
+name = "ram_DecompressLZ1_224"
+
+[[extra_func]]
+addr = 0x0234022c
+mode = "arm"
+name = "ram_DecompressLZ1_22c"
+
 [[code_copy]]
 runtime_start = 0x02341000
 source_start = 0x08001dc8
@@ -21102,13 +21262,123 @@ name = "ram_DecompressLZ"
 [[code_copy]]
 runtime_start = 0x0234c000
 source_start = 0x08002808
-size = 0x400
+size = 0x4ec
 name = "ram_DecompressLZ2"
 
 [[extra_func]]
 addr = 0x0234c000
 mode = "arm"
 name = "ram_DecompressLZ2"
+
+[[extra_func]]
+addr = 0x0234c058
+mode = "arm"
+name = "ram_DecompressLZ2_58"
+
+[[extra_func]]
+addr = 0x0234c06c
+mode = "arm"
+name = "ram_DecompressLZ2_6c"
+
+[[extra_func]]
+addr = 0x0234c098
+mode = "arm"
+name = "ram_DecompressLZ2_98"
+
+[[extra_func]]
+addr = 0x0234c0ac
+mode = "arm"
+name = "ram_DecompressLZ2_ac"
+
+[[extra_func]]
+addr = 0x0234c0dc
+mode = "arm"
+name = "ram_DecompressLZ2_dc"
+
+[[extra_func]]
+addr = 0x0234c0f0
+mode = "arm"
+name = "ram_DecompressLZ2_f0"
+
+[[extra_func]]
+addr = 0x0234c300
+mode = "arm"
+name = "ram_DecompressLZ2_300"
+
+[[extra_func]]
+addr = 0x0234c320
+mode = "arm"
+name = "ram_DecompressLZ2_320"
+
+[[extra_func]]
+addr = 0x0234c340
+mode = "arm"
+name = "ram_DecompressLZ2_340"
+
+[[extra_func]]
+addr = 0x0234c360
+mode = "arm"
+name = "ram_DecompressLZ2_360"
+
+[[extra_func]]
+addr = 0x0234c380
+mode = "arm"
+name = "ram_DecompressLZ2_380"
+
+[[extra_func]]
+addr = 0x0234c3a0
+mode = "arm"
+name = "ram_DecompressLZ2_3a0"
+
+[[extra_func]]
+addr = 0x0234c3c0
+mode = "arm"
+name = "ram_DecompressLZ2_3c0"
+
+[[extra_func]]
+addr = 0x0234c3e0
+mode = "arm"
+name = "ram_DecompressLZ2_3e0"
+
+[[extra_func]]
+addr = 0x0234c400
+mode = "arm"
+name = "ram_DecompressLZ2_400"
+
+[[extra_func]]
+addr = 0x0234c420
+mode = "arm"
+name = "ram_DecompressLZ2_420"
+
+[[extra_func]]
+addr = 0x0234c440
+mode = "arm"
+name = "ram_DecompressLZ2_440"
+
+[[extra_func]]
+addr = 0x0234c460
+mode = "arm"
+name = "ram_DecompressLZ2_460"
+
+[[extra_func]]
+addr = 0x0234c480
+mode = "arm"
+name = "ram_DecompressLZ2_480"
+
+[[extra_func]]
+addr = 0x0234c4a0
+mode = "arm"
+name = "ram_DecompressLZ2_4a0"
+
+[[extra_func]]
+addr = 0x0234c4c0
+mode = "arm"
+name = "ram_DecompressLZ2_4c0"
+
+[[extra_func]]
+addr = 0x0234c4e0
+mode = "arm"
+name = "ram_DecompressLZ2_4e0"
 
 [[code_copy]]
 runtime_start = 0x0234d000
@@ -21124,7 +21394,7 @@ name = "ram_UploadPalette"
 [[code_copy]]
 runtime_start = 0x0234e000
 source_start = 0x08002d5c
-size = 0x400
+size = 0x1000
 name = "ram_FixupRamCode"
 
 [[extra_func]]
@@ -21135,7 +21405,7 @@ name = "ram_FixupRamCode"
 [[code_copy]]
 runtime_start = 0x0234f000
 source_start = 0x08009bb8
-size = 0x400
+size = 0x8dc
 name = "ram_DrawSprite"
 
 [[extra_func]]
@@ -21143,10 +21413,80 @@ addr = 0x0234f000
 mode = "arm"
 name = "ram_DrawSprite"
 
+[[extra_func]]
+addr = 0x0234f008
+mode = "arm"
+name = "ram_DrawSprite_8"
+
+[[extra_func]]
+addr = 0x0234f020
+mode = "arm"
+name = "ram_DrawSprite_20"
+
+[[extra_func]]
+addr = 0x0234f034
+mode = "arm"
+name = "ram_DrawSprite_34"
+
+[[extra_func]]
+addr = 0x0234f048
+mode = "arm"
+name = "ram_DrawSprite_48"
+
+[[extra_func]]
+addr = 0x0234f05c
+mode = "arm"
+name = "ram_DrawSprite_5c"
+
+[[extra_func]]
+addr = 0x0234f0d8
+mode = "arm"
+name = "ram_DrawSprite_d8"
+
+[[extra_func]]
+addr = 0x0234f0e4
+mode = "arm"
+name = "ram_DrawSprite_e4"
+
+[[extra_func]]
+addr = 0x0234f0ec
+mode = "arm"
+name = "ram_DrawSprite_ec"
+
+[[extra_func]]
+addr = 0x0234f0f4
+mode = "arm"
+name = "ram_DrawSprite_f4"
+
+[[extra_func]]
+addr = 0x0234f144
+mode = "arm"
+name = "ram_DrawSprite_144"
+
+[[extra_func]]
+addr = 0x0234f148
+mode = "arm"
+name = "ram_DrawSprite_148"
+
+[[extra_func]]
+addr = 0x0234f584
+mode = "arm"
+name = "ram_DrawSprite_584"
+
+[[extra_func]]
+addr = 0x0234f5dc
+mode = "arm"
+name = "ram_DrawSprite_5dc"
+
+[[extra_func]]
+addr = 0x0234f5f0
+mode = "arm"
+name = "ram_DrawSprite_5f0"
+
 [[code_copy]]
 runtime_start = 0x02350000
 source_start = 0x0800a494
-size = 0x400
+size = 0x1000
 name = "ram_ActorScript"
 
 [[extra_func]]
@@ -21154,16 +21494,129 @@ addr = 0x02350000
 mode = "arm"
 name = "ram_ActorScript"
 
+[[extra_func]]
+addr = 0x02350048
+mode = "arm"
+name = "ram_ActorScript_48"
+
+[[extra_func]]
+addr = 0x023500b0
+mode = "arm"
+name = "ram_ActorScript_b0"
+
+[[extra_func]]
+addr = 0x02350138
+mode = "arm"
+name = "ram_ActorScript_138"
+
+[[extra_func]]
+addr = 0x0235017c
+mode = "arm"
+name = "ram_ActorScript_17c"
+
+[[extra_func]]
+addr = 0x023501a0
+mode = "arm"
+name = "ram_ActorScript_1a0"
+
+[[extra_func]]
+addr = 0x023501f8
+mode = "arm"
+name = "ram_ActorScript_1f8"
+
+[[extra_func]]
+addr = 0x02350214
+mode = "arm"
+name = "ram_ActorScript_214"
+
 [[code_copy]]
 runtime_start = 0x02351000
 source_start = 0x08015e10
-size = 0x400
+size = 0x1000
 name = "ram_IconDecompress"
 
 [[extra_func]]
 addr = 0x02351000
 mode = "arm"
 name = "ram_IconDecompress"
+
+[[code_copy]]
+runtime_start = 0x02380000
+source_start = 0x08b00000
+size = 0x1400
+name = "ramlib_mixer_variant_0"
+
+[[extra_func]]
+addr = 0x023807c8
+mode = "arm"
+name = "mixer0_030007c8"
+
+[[extra_func]]
+addr = 0x0238081c
+mode = "arm"
+name = "mixer0_0300081c"
+
+[[extra_func]]
+addr = 0x02380820
+mode = "arm"
+name = "mixer0_03000820"
+
+[[extra_func]]
+addr = 0x02380828
+mode = "arm"
+name = "mixer0_03000828"
+
+[[code_copy]]
+runtime_start = 0x02382000
+source_start = 0x08b02000
+size = 0x1400
+name = "ramlib_mixer_variant_1"
+
+[[extra_func]]
+addr = 0x023827c8
+mode = "arm"
+name = "mixer1_030007c8"
+
+[[extra_func]]
+addr = 0x0238281c
+mode = "arm"
+name = "mixer1_0300081c"
+
+[[extra_func]]
+addr = 0x02382820
+mode = "arm"
+name = "mixer1_03000820"
+
+[[extra_func]]
+addr = 0x02382828
+mode = "arm"
+name = "mixer1_03000828"
+
+[[code_copy]]
+runtime_start = 0x02384000
+source_start = 0x08b04000
+size = 0x1400
+name = "ramlib_mixer_variant_2"
+
+[[extra_func]]
+addr = 0x023847c8
+mode = "arm"
+name = "mixer2_030007c8"
+
+[[extra_func]]
+addr = 0x0238481c
+mode = "arm"
+name = "mixer2_0300081c"
+
+[[extra_func]]
+addr = 0x02384820
+mode = "arm"
+name = "mixer2_03000820"
+
+[[extra_func]]
+addr = 0x02384828
+mode = "arm"
+name = "mixer2_03000828"
 
 [[extra_func]]
 addr = 0x080003c0

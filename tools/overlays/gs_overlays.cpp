@@ -171,11 +171,29 @@ void relocate_thumb_calls(std::vector<uint8_t>& code) {
     }
 }
 
+// The mixer loop (library offset 0x828) is four 9-word groups; the game fills
+// words 0, 1, 3, 4, 5 and 6 of each group from a 6-word table entry at 0x8D4
+// plus 0, 0x18 or 0x30 (decomp ramlib.s, .Lf38 to .Lf98).
+void patch_mixer_loop(std::vector<uint8_t>& lib, std::size_t variant) {
+    constexpr std::size_t kTable = 0x8D4, kEntry = 0x18, kLoop = 0x828, kGroup = 0x24;
+    constexpr std::size_t kSlots[6] = {0, 4, 12, 16, 20, 24};
+    const std::vector<uint8_t> original = lib;
+    for (std::size_t group = 0; group < 4; ++group) {
+        for (std::size_t word = 0; word < 6; ++word) {
+            const std::size_t from = kTable + variant * kEntry + word * 4;
+            const std::size_t to = kLoop + group * kGroup + kSlots[word];
+            std::copy(original.begin() + from, original.begin() + from + 4, lib.begin() + to);
+        }
+    }
+}
+
 }  // namespace
 
 const std::vector<uint32_t>& overlay_offsets() { return kOffsets; }
 
-std::size_t extended_image_size() { return kRomSize + kOffsets.size() * kSlotSize; }
+std::size_t extended_image_size() {
+    return kRomSize + kOffsets.size() * kSlotSize + kMixerVariants * kMixerSlotSize;
+}
 
 bool extract(const std::vector<uint8_t>& rom, uint32_t offset,
              std::vector<uint8_t>& code, std::string& error) {
@@ -221,6 +239,13 @@ bool build_extended_image(const std::vector<uint8_t>& rom,
         }
         std::copy(code.begin(), code.end(), image.begin() + kRomSize + i * kSlotSize);
         if (sizes) sizes->push_back(code.size());
+    }
+    const std::size_t mixer_base = kRomSize + kOffsets.size() * kSlotSize;
+    for (std::size_t v = 0; v < kMixerVariants; ++v) {
+        std::vector<uint8_t> lib(rom.begin() + kRamLibSource,
+                                 rom.begin() + kRamLibSource + kRamLibSize);
+        patch_mixer_loop(lib, v);
+        std::copy(lib.begin(), lib.end(), image.begin() + mixer_base + v * kMixerSlotSize);
     }
     return true;
 }

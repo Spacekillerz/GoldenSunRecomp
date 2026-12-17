@@ -12,7 +12,8 @@ Every overlay executes at EWRAM 0x02008000, but the recompiler keys functions
 by address. Each overlay is therefore declared at its own fake runtime base:
 gbarecomp matches native RAM fragments by content at run time, so the declared
 address only steers discovery. The ARM routines the game copies into its IWRAM
-heap get the same treatment. Rerun after changing the extractor or the seeds.
+heap, and the three self-patched forms of its sound mixer, get the same
+treatment. Rerun after changing the extractor or the seeds.
 """
 import json
 import sys
@@ -24,9 +25,16 @@ RUN_BASE = 0x02008000
 OVERLAY_FAKE_BASE = 0x02040000
 ROUTINE_FAKE_BASE = 0x02340000
 ROUTINE_SLOT = 0x1000
-ROUTINE_MAX = 0x400
+MIXER_FAKE_BASE = 0x02380000
+MIXER_SLOT = 0x2000
+MIXER_VARIANTS = 3
+RAMLIB_SIZE = 0x1400
+# ARM labels of the self-patching mixer loop in the IWRAM library (decomp
+# ramlib.s .Lf38, .Lf8c, .Lf90, .Lf98), as offsets from 0x03000000.
+MIXER_ENTRIES = (0x7C8, 0x81C, 0x820, 0x828)
 HEADER_ENTRIES = 6
 THUNK = 0x47204C00  # ldr r4, [pc, #0]; bx r4
+MOV_LR_PC = 0xE1A0E00F
 
 # ARM routines DMA-copied into the IWRAM heap before each call; they never run
 # from the cartridge, so nothing reaches them without a seed.
@@ -41,6 +49,20 @@ RAM_ROUTINES = [
     ("FixupRamCode", 0x08002D5C), ("DrawSprite", 0x08009BB8),
     ("ActorScript", 0x0800A494), ("IconDecompress", 0x08015E10),
 ]
+
+# Entries reached only through `add pc, ...` computed jumps (decomp sources).
+RAM_ROUTINE_ENTRIES = {
+    # lz1.s: two unrolled byte-copy blocks, 16 entries 8 bytes apart each.
+    "DecompressLZ1": [0x08001C74 + 8 * k for k in range(16)]
+                     + [0x08001D24 + 8 * k for k in range(16)],
+    # lz2.s: 16 bit-reader handlers of 0x20 bytes at .L2b08.
+    "DecompressLZ2": [0x08002B08 + 0x20 * k for k in range(16)],
+    # draw_sprite.s: the (r0 & 3) * 5 word entry into .L9bd8, and the
+    # halfword offset table at .L9cdc.
+    "DrawSprite": [0x08009BD8 + 0x14 * k for k in range(4)]
+                  + [0x08009BC0, 0x08009C90, 0x08009C9C, 0x08009CA4,
+                     0x08009CAC, 0x08009CFC, 0x08009D00],
+}
 
 
 def u16(b, o):
@@ -118,7 +140,7 @@ def main():
     starts = sorted(source for _, source in RAM_ROUTINES)
     for k, (name, source) in enumerate(RAM_ROUTINES):
         later = [s for s in starts if s > source]
-        size = min(later[0] - source, ROUTINE_MAX) if later else ROUTINE_MAX
+        size = min(later[0] - source, ROUTINE_SLOT) if later else ROUTINE_SLOT
         fake = ROUTINE_FAKE_BASE + k * ROUTINE_SLOT
         lines += ["[[code_copy]]",
                   f"runtime_start = {fake:#010x}",
@@ -126,6 +148,26 @@ def main():
                   f"size = {size:#x}",
                   f'name = "ram_{name}"', ""]
         extra_func(lines, fake, "arm", f"ram_{name}")
+        entries = set(RAM_ROUTINE_ENTRIES.get(name, ()))
+        # `mov lr, pc` before a computed jump: the callee returns 8 bytes on.
+        for at in range(source, source + size - 7, 4):
+            if u32(image, at - ROM_BASE) == MOV_LR_PC:
+                entries.add(at + 8)
+        for entry in sorted(entries):
+            assert source < entry < source + size, (name, hex(entry))
+            extra_func(lines, fake + entry - source, "arm",
+                       f"ram_{name}_{entry - source:x}")
+
+    mixer_source = ROM_BASE + ROM_SIZE + len(slots) * SLOT
+    for variant in range(MIXER_VARIANTS):
+        fake = MIXER_FAKE_BASE + variant * MIXER_SLOT
+        lines += ["[[code_copy]]",
+                  f"runtime_start = {fake:#010x}",
+                  f"source_start = {mixer_source + variant * MIXER_SLOT:#010x}",
+                  f"size = {RAMLIB_SIZE:#x}",
+                  f'name = "ramlib_mixer_variant_{variant}"', ""]
+        for entry in MIXER_ENTRIES:
+            extra_func(lines, fake + entry, "arm", f"mixer{variant}_{0x03000000 + entry:08x}")
 
     for address, mode in sorted(cartridge):
         extra_func(lines, address, mode)
